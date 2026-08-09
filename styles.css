@@ -60,10 +60,10 @@ nav {
 }
 
 .nav__link--anchor {
-    text-decoration: none;
-    color: var(--dark);
-    font-weight: 500;
-    transition: var(--transition);
+  text-decoration: none;
+  color: var(--orange);
+  font-weight: 500;
+  transition: var(--transition);
 }
 
 .nav__link--anchor:hover {
