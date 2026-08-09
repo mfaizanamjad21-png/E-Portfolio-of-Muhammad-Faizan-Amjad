@@ -11,70 +11,62 @@
 </head>
 <body>
 
-<section id="about-me">
+<!-- Navigation -->
+<header id="landing-page">
     <nav>
-        <div class="personal__logo">Muhammad Faizan Amjad</div>
+        <figure>
+            <img id="perosoal-logo" src="assets/logo.jpeg" alt="Logo">
+        </figure>
 
-        <ul class="nav__link--list">
-            <li class="nav__link">
-                <a href="#about-me" class="nav__link--anchor">About</a>
-            </li>
-            <li class="nav__link">
-                <a href="#languages" class="nav__link--anchor">Skills</a>
-            </li>
-            <li class="nav__link">
-                <a href="#projects" class="nav__link--anchor">Projects</a>
-            </li>
-            <li class="nav__link">
-                <a href="#contact" class="nav__link--anchor">Contact</a>
-            </li>
-        </ul>
+        <div class="nav__right">
+            <ul class="nav__link--list">
+                <li><a href="#about-me" class="nav__link--anchor">About</a></li>
+                <li><a href="#languages" class="nav__link--anchor">Skills</a></li>
+                <li><a href="#certificates" class="nav__link--anchor">Certificates</a></li>
+                <li><a href="#contact" class="nav__link--anchor">Contact</a></li>
+            </ul>
+
+            <button class="theme-toggle" aria-label="Toggle Dark Mode">
+                <i class="fa-solid fa-circle-half-stroke"></i>
+            </button>
+        </div>
     </nav>
+</header>
 
-    <div class="flex flex-1">
+<!-- About Me -->
+<section id="about-me">
+    <div class="flex">
         <div class="about-me__info row">
 
             <div class="about-me__info--container">
 
                 <figure class="about-me__picture--mask">
-                    <img src="./assets/f1.jpeg"
-                        class="about-me__picture"
-                        alt="Muhammad Faizan Amjad">
+                    <img src="./assets/f1.jpeg" class="about-me__picture" alt="Muhammad Faizan Amjad">
                 </figure>
 
                 <h1 class="about-me__info--title">
-                    Hi! I'm
-                    <span class="text--purple">Muhammad Faizan Amjad</span>
+                    Hi, I'm <span class="text--purple">Muhammad Faizan Amjad</span>
                 </h1>
 
                 <p class="about-me__info--para">
-                    I am a passionate Web Developer who enjoys building
-                    responsive, modern and user-friendly websites using
-                    HTML, CSS and JavaScript.
+                   I’m a <b class="text--purple">Frontend Software Engineer</b> with a strong passion for building modern, user‑focused web applications. I have a solid foundation in HTML, CSS, and JavaScript, and I’m continuously expanding my skill set to stay current with the latest trends in web development. I enjoy collaborating with teams to create innovative, high‑quality solutions that solve real-world problems and deliver great <b class="text--purple">user experiences</b>.
                 </p>
 
                 <div class="about-me__links">
 
-                    <a href="https://github.com/YOUR_GITHUB_USERNAME"
-                        target="_blank"
-                        class="about-me__link">
-                        <img src="./assets/github.png" width="40">
+                    <a href="https://github.com/mfaizanamjad21-png" target="_blank" class="about-me__link">
+                        <img src="./assets/github.png" width="40" alt="GitHub">
                     </a>
 
-                    <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME"
-                        target="_blank"
-                        class="about-me__link">
-                        <img src="./assets/linkdin.png" width="40">
+                    <a href="https://www.linkedin.com/in/muhammad-faizan-amjad-023a38280/" target="_blank" class="about-me__link">
+                        <img src="./assets/linkdin.png" width="40" alt="LinkedIn">
                     </a>
 
-                    <a href="mailto:YOUR_EMAIL@gmail.com"
-                        class="about-me__link">
-                        <img src="./assets/gmail.png" width="40">
+                    <a href="mailto:Mfaizanamjad21@gmail.com" class="about-me__link">
+                        <img src="./assets/gmail.png" width="40" alt="Email">
                     </a>
 
-                    <a href="./assets/muhammad faizan amjad cv 2026.pdf"
-                        download
-                        class="about-me__link">
+                    <a href="./assets/muhammad faizan amjad cv 2026.pdf" download class="about-me__link">
                         <i class="fas fa-file-pdf fa-2x"></i>
                     </a>
 
@@ -85,6 +77,7 @@
         </div>
     </div>
 </section>
+
 
 <!-- Skills -->
 <section id="languages">
@@ -100,31 +93,31 @@
                 <div class="language">
                     <i class="fab fa-html5 fa-4x"></i>
                     <p>HTML5</p>
-                </div>
-
-                <div class="language">
-                    <i class="fab fa-css3-alt fa-4x"></i>
-                    <p>CSS3</p>
+                    <a href="https://mfaizanamjad21-png.github.io/Fes-Project-by-Final-Project-/" target="_blank">View Project</a>
                 </div>
 
                 <div class="language">
                     <i class="fab fa-js fa-4x"></i>
                     <p>JavaScript</p>
+                    <a href="https://mfaizanamjad21-png.github.io/JavaScript-Projects/" target="_blank">View Project</a>
                 </div>
 
                 <div class="language">
                     <i class="fab fa-bootstrap fa-4x"></i>
                     <p>Bootstrap</p>
+                    <a href="https://mfaizanamjad21-png.github.io/Bootstrap-Projects/" target="_blank">View Project</a>
                 </div>
 
                 <div class="language">
                     <i class="fab fa-git-alt fa-4x"></i>
                     <p>Git</p>
+                    <a href="https://mfaizanamjad21-png.github.io/Git-Projects/" target="_blank">View Project</a>
                 </div>
 
                 <div class="language">
                     <i class="fab fa-github fa-4x"></i>
                     <p>GitHub</p>
+                    <a href="https://mfaizanamjad21-png.github.io/GitHub-Projects/" target="_blank">View Project</a>
                 </div>
 
             </div>
@@ -133,151 +126,132 @@
     </div>
 </section>
 
-<!-- Projects -->
-<section id="projects">
+<!-- Frontend Software Engineer -->
+<section id="frontend-role">
     <div class="container">
         <div class="row">
 
             <h1 class="section__title">
-                My <span class="text--purple">Projects</span>
+                Frontend <span class="text--purple">Software Engineer</span>
             </h1>
 
-            <ul class="project__list">
+            <p class="frontend__description">
+                As a Frontend Software Engineer, I specialize in building responsive, user‑friendly, and visually appealing web applications. 
+                I focus on writing clean, maintainable code and creating seamless user experiences using modern frontend technologies.
+            </p>
 
-                <li class="project">
+            <div class="frontend__highlights">
 
-                      </div> <!-- Certificates -->
+                <div class="highlight">
+                    <i class="fa-solid fa-code fa-3x"></i>
+                    <h3>Clean & Modern UI</h3>
+                    <p>I design interfaces that are intuitive, accessible, and optimized for all devices.</p>
+                </div>
+
+                <div class="highlight">
+                    <i class="fa-solid fa-laptop-code fa-3x"></i>
+                    <h3>Responsive Development</h3>
+                    <p>Every project is built to look great on desktops, tablets, and mobile screens.</p>
+                </div>
+
+                <div class="highlight">
+                    <i class="fa-solid fa-rocket fa-3x"></i>
+                    <h3>Performance Focused</h3>
+                    <p>I ensure fast load times, smooth interactions, and optimized frontend architecture.</p>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+<!-- Certificates -->
 <section id="certificates">
-  <div class="container">
-    <div class="row">
-      <h1 class="section__title">
-        My <span class="text--purple">Coursera Certificates</span>
-      </h1>
+    <div class="container">
+        <div class="row">
 
-      <div class="certificate__list">
+            <h1 class="section__title">
+                My <span class="text--purple">Coursera Certificates</span>
+            </h1>
 
-        <div class="certificate">
-          <h3>IBM / Coursera Certificate 1</h3>
-          <a href="./assets/Coursera 04APGLIZ36GL.pdf" target="_blank" class="certificate__btn">
-            View Certificate
-          </a>
-        </div>
+            <div class="certificate__list">
 
-        <div class="certificate">
-          <h3>IBM / Coursera Certificate 2</h3>
-          <a href="./assets/Coursera 7SZMPJLAG4B4.pdf" target="_blank" class="certificate__btn">
-            View Certificate
-          </a>
-        </div>
+                <div class="certificate">
+                    <h3>IBM / Coursera Certificate 1</h3>
+                    <a href="./assets/Coursera 04APGLIZ36GL.pdf" target="_blank" class="certificate__btn">View Certificate</a>
+                </div>
 
-        <div class="certificate">
-          <h3>IBM / Coursera Certificate 3</h3>
-          <a href="./assets/Coursera 7YSPNEH0FDM5.pdf" target="_blank" class="certificate__btn">
-            View Certificate
-          </a>
-        </div>
+                <div class="certificate">
+                    <h3>IBM / Coursera Certificate 2</h3>
+                    <a href="./assets/Coursera 7SZMPJLAG4B4.pdf" target="_blank" class="certificate__btn">View Certificate</a>
+                </div>
 
-        <div class="certificate">
-          <h3>IBM / Coursera Certificate 4</h3>
-          <a href="./assets/Coursera 8OYN12XLUZIL.pdf" target="_blank" class="certificate__btn">
-            View Certificate
-          </a>
-        </div>
+                <div class="certificate">
+                    <h3>IBM / Coursera Certificate 3</h3>
+                    <a href="./assets/Coursera 7YSPNEH0FDM5.pdf" target="_blank" class="certificate__btn">View Certificate</a>
+                </div>
 
-        <div class="certificate">
-          <h3>IBM / Coursera Certificate 5</h3>
-          <a href="./assets/Coursera 20X80HL8LESU.pdf" target="_blank" class="certificate__btn">
-            View Certificate
-          </a>
-        </div>
+                <div class="certificate">
+                    <h3>IBM / Coursera Certificate 4</h3>
+                    <a href="./assets/Coursera 8OYN12XLUZIL.pdf" target="_blank" class="certificate__btn">View Certificate</a>
+                </div>
 
-        <div class="certificate">
-          <h3>IBM / Coursera Certificate 6</h3>
-          <a href="./assets/Coursera 71OQ06CPH53T.pdf" target="_blank" class="certificate__btn">
-            View Certificate
-          </a>
-        </div>
+                <div class="certificate">
+                    <h3>IBM / Coursera Certificate 5</h3>
+                    <a href="./assets/Coursera 20X80HL8LESU.pdf" target="_blank" class="certificate__btn">View Certificate</a>
+                </div>
 
-        <div class="certificate">
-          <h3>IBM / Coursera Certificate 7</h3>
-          <a href="./assets/Coursera M1VO1HB73UFJ.pdf" target="_blank" class="certificate__btn">
-            View Certificate
-          </a>
-        </div>
+                <div class="certificate">
+                    <h3>IBM / Coursera Certificate 6</h3>
+                    <a href="./assets/Coursera 71OQ06CPH53T.pdf" target="_blank" class="certificate__btn">View Certificate</a>
+                </div>
 
-        <div class="certificate">
-          <h3>IBM / Coursera Certificate 8</h3>
-          <a href="./assets/Coursera OVSGVDWE4978.pdf" target="_blank" class="certificate__btn">
-            View Certificate
-          </a>
-        </div>
+                <div class="certificate">
+                    <h3>IBM / Coursera Certificate 7</h3>
+                    <a href="./assets/Coursera M1VO1HB73UFJ.pdf" target="_blank" class="certificate__btn">View Certificate</a>
+                </div>
 
-        <div class="certificate">
-          <h3>IBM / Coursera Certificate 9</h3>
-          <a href="./assets/Coursera QYK1AI9696FZ.pdf" target="_blank" class="certificate__btn">
-            View Certificate
-          </a>
-        </div>
+                <div class="certificate">
+                    <h3>IBM / Coursera Certificate 8</h3>
+                    <a href="./assets/Coursera OVSGVDWE4978.pdf" target="_blank" class="certificate__btn">View Certificate</a>
+                </div>
 
-        <div class="certificate">
-          <h3>IBM / Coursera Certificate 10</h3>
-          <a href="./assets/Coursera U2D18RZZT3ZW.pdf" target="_blank" class="certificate__btn">
-            View Certificate
-          </a>
-        </div>
+                <div class="certificate">
+                    <h3>IBM / Coursera Certificate 9</h3>
+                    <a href="./assets/Coursera QYK1AI9696FZ.pdf" target="_blank" class="certificate__btn">View Certificate</a>
+                </div>
 
-                      
+                <div class="certificate">
+                    <h3>IBM / Coursera Certificate 10</h3>
+                    <a href="./assets/Coursera U2D18RZZT3ZW.pdf" target="_blank" class="certificate__btn">View Certificate</a>
+                </div>
 
-      </div>
-    </div>
-  </div>
-</section>
-
-                    </div>
-
-                </li>
-
-            </ul>
+            </div>
 
         </div>
     </div>
 </section>
 
-<!-- Contact -->
+<!-- Footer -->
 <footer id="contact">
-
     <div class="row footer__row">
 
-        <img src="./assets/logo.jpeg"
-            width="120"
-            alt="Logo">
+        <img src="./assets/logo.jpeg" width="120" alt="Logo">
 
         <h2>Muhammad Faizan Amjad</h2>
 
         <div class="footer__social--list">
 
-            <a href="https://github.com/YOUR_GITHUB_USERNAME"
-                target="_blank"
-                class="footer__social--link">
-                GitHub
-            </a>
+            <a href="https://github.com/mfaizanamjad21-png" target="_blank" class="footer__social--link">GitHub</a>
 
-            <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME"
-                target="_blank"
-                class="footer__social--link">
-                LinkedIn
-            </a>
+            <a href="https://www.linkedin.com/in/muhammad-faizan-amjad-023a38280" target="_blank" class="footer__social--link">LinkedIn</a>
 
-            <a href="mailto:YOUR_EMAIL@gmail.com"
-                class="footer__social--link">
-                Email
-            </a>
+            <a href="mailto:Mfaizanamjad21@gmail.com" class="footer__social--link">Email</a>
 
-            <a href="./assets/muhammad faizan amjad cv 2026.pdf"
-                download
-                class="footer__social--link">
-                Resume
-            </a>
+            <a href="./assets/muhammad faizan amjad cv 2026.pdf" download class="footer__social--link">Resume</a>
 
         </div>
 
@@ -286,7 +260,7 @@
         </p>
 
     </div>
-
 </footer>
 
 </body>
+</html>
