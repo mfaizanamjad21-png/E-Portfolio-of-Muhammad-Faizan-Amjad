@@ -274,21 +274,49 @@
 
 <!-- Chat Popup -->
 <div class="chat-popup" id="chatPopup">
- <div class="chat-history">
-  <h3>About Me</h3>
-  <p>
-    My name is <b>Muhammad Faizan Amjad</b>, and I’m <b>20 years old</b>.<br>
-    I’m actively developing my skills as a <b>Frontend Software Engineer</b>.<br>
-    I joined this course to grow professionally and prepare for a good job opportunity.
-  </p>
+
+  <div class="chat-history">
+    <h3>About Me</h3>
+
+    <div class="chat-profile">
+      <img src="./assets/f1.jpeg" class="chat-profile-img" alt="Faizan">
+      <p><b>Muhammad Faizan Amjad</b><br>Frontend Software Engineer</p>
+    </div>
+
+    <h4 class="chat-subtitle">My Tech Stack</h4>
+    <div class="chat-icons">
+      <img src="./assets/javascript-1-225993.webp" alt="JavaScript">
+      <img src="./assets/react-3-1175109.webp" alt="React">
+      <img src="./assets/typescript-3521774-2945272.webp" alt="TypeScript">
+      <img src="./assets/vue-282497.webp" alt="Vue">
+      <img src="./assets/nuxt-dot-js-3628959-3030184.webp" alt="Nuxt">
+      <img src="./assets/mobx.png" alt="MobX">
+    </div>
+
+<h4 class="chat-subtitle">My Social & Files</h4>
+<div class="chat-icons">
+
+  <a href="https://www.linkedin.com/in/muhammad-faizan-amjad-023a38280/" target="_blank">
+    <img src="./assets/linkdin.png" alt="LinkedIn">
+  </a>
+
+  <a href="tel:9195398330">
+    <img src="./assets/phone logo.jpeg" alt="Phone">
+  </a>
+
+  <a href="https://github.com/mfaizanamjad21-png" target="_blank">
+    <img src="./assets/github.png" alt="GitHub">
+  </a>
+
 </div>
 
 
-  <form action="mailto:Mfaizanamjad21@gmail.com" method="POST" enctype="text/plain">
+  <form id="contactForm">
     <input type="email" name="email" placeholder="Your Email" required>
     <textarea name="message" placeholder="Your Message" required></textarea>
     <button type="submit" class="chat-send-btn">Send</button>
   </form>
+
 </div>
 
 
