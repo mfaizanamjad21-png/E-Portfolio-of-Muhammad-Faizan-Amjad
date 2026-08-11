@@ -1,331 +1,339 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Muhammad Faizan Amjad | Portfolio</title>
 
-    <link rel="stylesheet" href="./styles.css">
-    <script src="https://kit.fontawesome.com/c8e4d183c2.js" crossorigin="anonymous"></script>
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad Faizan Amjad | Portfolio</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="scripts.js" crossorigin="anonymous"></script>
 </head>
+
 <body>
 
-<!-- Navigation -->
-<header id="landing-page">
+  <!-- Navigation -->
+  <header id="landing-page">
     <nav>
-        <figure>
-            <img id="perosoal-logo" src="assets/logo.jpeg" alt="Logo">
-        </figure>
+      <figure>
+        <img id="perosoal-logo" src="assets/logo.jpeg" alt="Logo">
+      </figure>
 
-        <div class="nav__right">
-            <ul class="nav__link--list">
-                <li><a href="#about-me" class="nav__link--anchor">About</a></li>
-                <li><a href="#languages" class="nav__link--anchor">Skills</a></li>
-                <li><a href="#certificates" class="nav__link--anchor">Certificates</a></li>
-                <li><a href="#contact" class="nav__link--anchor">Contact</a></li>
-            </ul>
+      <div class="nav__right">
+        <ul class="nav__link--list">
+          <li><a href="#about-me" class="nav__link--anchor">About</a></li>
+          <li><a href="#languages" class="nav__link--anchor">Skills</a></li>
+          <li><a href="#certificates" class="nav__link--anchor">Certificates</a></li>
+          <li><a href="#contact" class="nav__link--anchor">Contact</a></li>
+        </ul>
 
-            <button class="theme-toggle" aria-label="Toggle Dark Mode">
-                <i class="fa-solid fa-circle-half-stroke"></i>
-            </button>
-        </div>
+        <button class="theme-toggle" aria-label="Toggle Dark Mode">
+          <i class="fa-solid fa-circle-half-stroke"></i>
+        </button>
+      </div>
     </nav>
-</header>
+  </header>
 
-<!-- About Me -->
-<section id="about-me">
+  <!-- About Me -->
+  <section id="about-me">
     <div class="flex">
-        <div class="about-me__info row">
+      <div class="about-me__info row">
+        <div class="about-me__info--container">
 
-            <div class="about-me__info--container">
+          <figure class="about-me__picture--mask">
+            <img src="./assets/f1.jpeg" class="about-me__picture" alt="Muhammad Faizan Amjad">
+          </figure>
 
-                <figure class="about-me__picture--mask">
-                    <img src="./assets/f1.jpeg" class="about-me__picture" alt="Muhammad Faizan Amjad">
-                </figure>
+          <h1 class="about-me__info--title">
+            Hi, I'm <span class="name-highlight">Muhammad Faizan Amjad</span>
+          </h1>
 
-                <h1 class="about-me__info--title">
-                    Hi, I'm <span class="text--purple">Muhammad Faizan Amjad</span>
-                </h1>
+          <p class="about-me__info--para">
+            I’m a <b class="text--purple">Frontend Software Engineer</b> with a strong passion for building modern,
+            user‑focused web applications. I have a solid foundation in HTML, CSS, and JavaScript, and I’m continuously
+            expanding my skill set to stay current with the latest trends in web development. I enjoy collaborating with
+            teams to create innovative, high‑quality solutions that solve real-world problems and deliver great
+            <b class="text--purple">user experiences</b>.
+          </p>
 
-                <p class="about-me__info--para">
-                   I’m a <b class="text--purple">Frontend Software Engineer</b> with a strong passion for building modern, user‑focused web applications. I have a solid foundation in HTML, CSS, and JavaScript, and I’m continuously expanding my skill set to stay current with the latest trends in web development. I enjoy collaborating with teams to create innovative, high‑quality solutions that solve real-world problems and deliver great <b class="text--purple">user experiences</b>.
-                </p>
+          <div class="about-me__links">
+            <a href="https://github.com/mfaizanamjad21-png" target="_blank" class="about-me__link">
+              <img src="./assets/github.png" width="40" alt="GitHub">
+            </a>
 
-                <div class="about-me__links">
+            <a href="https://www.linkedin.com/in/muhammad-faizan-amjad-023a38280/" target="_blank"
+              class="about-me__link">
+              <img src="./assets/linkdin.png" width="40" alt="LinkedIn">
+            </a>
 
-                    <a href="https://github.com/mfaizanamjad21-png" target="_blank" class="about-me__link">
-                        <img src="./assets/github.png" width="40" alt="GitHub">
-                    </a>
+            <a href="mailto:Mfaizanamjad21@gmail.com" class="about-me__link">
+              <img src="./assets/gmail.png" width="40" alt="Email">
+            </a>
 
-                    <a href="https://www.linkedin.com/in/muhammad-faizan-amjad-023a38280/" target="_blank" class="about-me__link">
-                        <img src="./assets/linkdin.png" width="40" alt="LinkedIn">
-                    </a>
+            <a href="./assets/muhammad faizan amjad cv 2026.pdf" download class="about-me__link">
+              <i class="fas fa-file-pdf fa-2x"></i>
+            </a>
+          </div>
 
-                    <a href="mailto:Mfaizanamjad21@gmail.com" class="about-me__link">
-                        <img src="./assets/gmail.png" width="40" alt="Email">
-                    </a>
-
-                    <a href="./assets/muhammad faizan amjad cv 2026.pdf" download class="about-me__link">
-                        <i class="fas fa-file-pdf fa-2x"></i>
-                    </a>
-
-                </div>
-                <button class="mail__btn click"
-                <i class="fas fa-envelope"></i></button>
-
-            </div>
+          <button class="mail__btn click">
+            <i class="fas fa-envelope"></i>
+          </button>
 
         </div>
+      </div>
     </div>
-</section>
+  </section>
 
-
-<!-- Skills -->
-<section id="languages">
+  <!-- Skills -->
+  <section id="languages">
     <div class="container">
-        <div class="row">
+      <div class="row">
+        <h1 class="section__title"> My <span class="text--purple">Skills</span> </h1>
 
-            <h1 class="section__title">
-                My <span class="text--purple">Skills</span>
-            </h1>
+        <div class="language__list">
 
-            <div class="language__list">
+          <div class="language">
+            <i class="fab fa-html5 fa-4x"></i>
+            <p>HTML5</p>
+            <a href="https://mfaizanamjad21-png.github.io/Fes-Project-by-Final-Project-/" target="_blank">View Project</a>
+          </div>
 
-                <div class="language">
-                    <i class="fab fa-html5 fa-4x"></i>
-                    <p>HTML5</p>
-                    <a href="https://mfaizanamjad21-png.github.io/Fes-Project-by-Final-Project-/" target="_blank">View Project</a>
-                </div>
+          <div class="language">
+            <i class="fab fa-js fa-4x"></i>
+            <p>JavaScript</p>
+            <a href="https://mfaizanamjad21-png.github.io/JavaScript-Projects/" target="_blank">View Project</a>
+          </div>
 
-                <div class="language">
-                    <i class="fab fa-js fa-4x"></i>
-                    <p>JavaScript</p>
-                    <a href="https://mfaizanamjad21-png.github.io/JavaScript-Projects/" target="_blank">View Project</a>
-                </div>
+          <div class="language">
+            <i class="fab fa-bootstrap fa-4x"></i>
+            <p>Bootstrap</p>
+            <a href="https://mfaizanamjad21-png.github.io/Bootstrap-Projects/" target="_blank">View Project</a>
+          </div>
 
-                <div class="language">
-                    <i class="fab fa-bootstrap fa-4x"></i>
-                    <p>Bootstrap</p>
-                    <a href="https://mfaizanamjad21-png.github.io/Bootstrap-Projects/" target="_blank">View Project</a>
-                </div>
+          <div class="language">
+            <i class="fab fa-git-alt fa-4x"></i>
+            <p>Git</p>
+            <a href="https://mfaizanamjad21-png.github.io/Git-Projects/" target="_blank">View Project</a>
+          </div>
 
-                <div class="language">
-                    <i class="fab fa-git-alt fa-4x"></i>
-                    <p>Git</p>
-                    <a href="https://mfaizanamjad21-png.github.io/Git-Projects/" target="_blank">View Project</a>
-                </div>
-
-                <div class="language">
-                    <i class="fab fa-github fa-4x"></i>
-                    <p>GitHub</p>
-                    <a href="https://mfaizanamjad21-png.github.io/GitHub-Projects/" target="_blank">View Project</a>
-                </div>
-
-            </div>
+          <div class="language">
+            <i class="fab fa-github fa-4x"></i>
+            <p>GitHub</p>
+            <a href="https://mfaizanamjad21-png.github.io/GitHub-Projects/" target="_blank">View Project</a>
+          </div>
 
         </div>
+      </div>
     </div>
-</section>
+  </section>
 
-<!-- Frontend Software Engineer -->
-<section id="frontend-role">
+  <!-- Frontend Role -->
+  <section id="frontend-role">
     <div class="container">
-        <div class="row">
+      <div class="row">
 
-            <h1 class="section__title">
-                Frontend <span class="text--purple">Software Engineer</span>
-            </h1>
+        <h1 class="section__title"> Frontend <span class="text--purple">Software Engineer</span> </h1>
 
-            <p class="frontend__description">
-                As a Frontend Software Engineer, I specialize in building responsive, user‑friendly, and visually appealing web applications. 
-                I focus on writing clean, maintainable code and creating seamless user experiences using modern frontend technologies.
-            </p>
-
-            <div class="frontend__highlights">
-
-                <div class="highlight">
-                    <i class="fa-solid fa-code fa-3x"></i>
-                    <h3>Clean & Modern UI</h3>
-                    <p>I design interfaces that are intuitive, accessible, and optimized for all devices.</p>
-                </div>
-
-                <div class="highlight">
-                    <i class="fa-solid fa-laptop-code fa-3x"></i>
-                    <h3>Responsive Development</h3>
-                    <p>Every project is built to look great on desktops, tablets, and mobile screens.</p>
-                </div>
-
-                <div class="highlight">
-                    <i class="fa-solid fa-rocket fa-3x"></i>
-                    <h3>Performance Focused</h3>
-                    <p>I ensure fast load times, smooth interactions, and optimized frontend architecture.</p>
-                </div>
-
-            </div>
-
-        </div>
-    </div>
-</section>
-
-
-
-<!-- Certificates -->
-<section id="certificates">
-    <div class="container">
-        <div class="row">
-
-            <h1 class="section__title">
-                My <span class="text--purple">Coursera Certificates</span>
-            </h1>
-
-            <div class="certificate__list">
-
-                <div class="certificate">
-                    <h3>Python Project for Data Science </h3>
-                    <a href="./assets/Coursera 04APGLIZ36GL.pdf" target="_blank" class="certificate__btn">View Certificate</a>
-                </div>
-
-                <div class="certificate">
-                    <h3>Excel Basics for Data Analysis</h3>
-                    <a href="./assets/Coursera 7SZMPJLAG4B4.pdf" target="_blank" class="certificate__btn">View Certificate</a>
-                </div>
-
-                <div class="certificate">
-                    <h3>Introduction to Data Analytics </h3>
-                    <a href="./assets/Coursera 7YSPNEHOFDM5.pdf" target="_blank" class="certificate__btn">View Certificate</a>
-                </div>
-
-                <div class="certificate">
-                    <h3>Data Visualization with Python</h3>
-                    <a href="./assets/Coursera 8OYN12XLUZIL.pdf" target="_blank" class="certificate__btn">View Certificate</a>
-                </div>
-
-                <div class="certificate">
-                    <h3>Databases and SQL for Data Science with Python</h3>
-                    <a href="./assets/Coursera 20X80HL8LESU.pdf" target="_blank" class="certificate__btn">View Certificate</a>
-                </div>
-
-                <div class="certificate">
-                    <h3>Generative AI: Enhance your Data Analytics Career</h3>
-                    <a href="./assets/Coursera 71OQ06CPH53T.pdf" target="_blank" class="certificate__btn">View Certificate</a>
-                </div>
-
-                <div class="certificate">
-                    <h3>IBM Data Analyst Capstone Project</h3>
-                    <a href="./assets/Coursera M1VO1HB73UFJ.pdf" target="_blank" class="certificate__btn">View Certificate</a>
-                </div>
-
-                <div class="certificate">
-                    <h3>Python for Data Science, AI & Development</h3>
-                    <a href="./assets/Coursera OVSGVDWE4978.pdf" target="_blank" class="certificate__btn">View Certificate</a>
-                </div>
-
-                <div class="certificate">
-                    <h3>Data Analysis with Python</h3>
-                    <a href="./assets/Coursera QYK1AI9696FZ.pdf" target="_blank" class="certificate__btn">View Certificate</a>
-                </div>
-
-                <div class="certificate">
-                    <h3>Data Visualization and Dashboards with Excel and Cognos</h3>
-                    <a href="./assets/Coursera U2D18RZZT3ZW.pdf" target="_blank" class="certificate__btn">View Certificate</a>
-                </div>
-
-            </div>
-
-        </div>
-    </div>
-</section>
-
-<!-- Footer -->
-<footer id="contact">
-    <div class="row footer__row">
-
-        <img src="./assets/logo.jpeg" width="120" alt="Logo">
-
-        <h2>Muhammad Faizan Amjad</h2>
-
-        <div class="footer__social--list">
-
-            <a href="https://github.com/mfaizanamjad21-png" target="_blank" class="footer__social--link">GitHub</a>
-
-            <a href="https://www.linkedin.com/in/muhammad-faizan-amjad-023a38280" target="_blank" class="footer__social--link">LinkedIn</a>
-
-            <a href="mailto:Mfaizanamjad21@gmail.com" class="footer__social--link">Email</a>
-
-            <a href="./assets/muhammad faizan amjad cv 2026.pdf" download class="footer__social--link">Resume</a>
-
-        </div>
-
-        <p class="footer__copyright">
-            © 2026 Muhammad Faizan Amjad. All rights reserved.
+        <p class="frontend__description">
+          As a Frontend Software Engineer, I specialize in building responsive, user‑friendly, and visually appealing web
+          applications. I focus on writing clean, maintainable code and creating seamless user experiences using modern
+          frontend technologies.
         </p>
 
+        <div class="frontend__highlights">
+
+          <div class="highlight">
+            <i class="fa-solid fa-code fa-3x"></i>
+            <h3>Clean & Modern UI</h3>
+            <p>I design interfaces that are intuitive, accessible, and optimized for all devices.</p>
+          </div>
+
+          <div class="highlight">
+            <i class="fa-solid fa-laptop-code fa-3x"></i>
+            <h3>Responsive Development</h3>
+            <p>Every project is built to look great on desktops, tablets, and mobile screens.</p>
+          </div>
+
+          <div class="highlight">
+            <i class="fa-solid fa-rocket fa-3x"></i>
+            <h3>Performance Focused</h3>
+            <p>I ensure fast load times, smooth interactions, and optimized frontend architecture.</p>
+          </div>
+
+        </div>
+
+      </div>
     </div>
-</footer>
+  </section>
 
-</body>
-</html>
+  <!-- Certificates -->
+  <section id="certificates">
+    <div class="container">
+      <div class="row">
 
-<!-- Floating Chat Button -->
-<div class="chat-btn" onclick="toggleChat()">
-  <img src="assets/chat-icon.png" alt="Chat Icon">
+        <h1 class="section__title"> My <span class="text--purple">Coursera Certificates</span> </h1>
+
+        <div class="certificate__list">
+
+          <div class="certificate">
+            <h3>Python Project for Data Science</h3>
+            <a href="./assets/Coursera 04APGLIZ36GL.pdf" target="_blank" class="certificate__btn">View Certificate</a>
+          </div>
+
+          <div class="certificate">
+            <h3>Excel Basics for Data Analysis</h3>
+            <a href="./assets/Coursera 7SZMPJLAG4B4.pdf" target="_blank" class="certificate__btn">View Certificate</a>
+          </div>
+
+          <div class="certificate">
+            <h3>Introduction to Data Analytics</h3>
+            <a href="./assets/Coursera 7YSPNEHOFDM5.pdf" target="_blank" class="certificate__btn">View Certificate</a>
+          </div>
+
+          <div class="certificate">
+            <h3>Data Visualization with Python</h3>
+            <a href="./assets/Coursera 8OYN12XLUZIL.pdf" target="_blank" class="certificate__btn">View Certificate</a>
+          </div>
+
+          <div class="certificate">
+            <h3>Databases and SQL for Data Science with Python</h3>
+            <a href="./assets/Coursera 20X80HL8LESU.pdf" target="_blank" class="certificate__btn">View Certificate</a>
+          </div>
+
+          <div class="certificate">
+            <h3>Generative AI: Enhance your Data Analytics Career</h3>
+            <a href="./assets/Coursera 71OQ06CPH53T.pdf" target="_blank" class="certificate__btn">View Certificate</a>
+          </div>
+
+          <div class="certificate">
+            <h3>IBM Data Analyst Capstone Project</h3>
+            <a href="./assets/Coursera M1VO1HB73UFJ.pdf" target="_blank" class="certificate__btn">View Certificate</a>
+          </div>
+
+          <div class="certificate">
+            <h3>Python for Data Science, AI & Development</h3>
+            <a href="./assets/Coursera OVSGVDWE4978.pdf" target="_blank" class="certificate__btn">View Certificate</a>
+          </div>
+
+          <div class="certificate">
+            <h3>Data Analysis with Python</h3>
+            <a href="./assets/Coursera QYK1AI9696FZ.pdf" target="_blank" class="certificate__btn">View Certificate</a>
+          </div>
+
+          <div class="certificate">
+            <h3>Data Visualization and Dashboards with Excel and Cognos</h3>
+            <a href="./assets/Coursera U2D18RZZT3ZW.pdf" target="_blank" class="certificate__btn">View Certificate</a>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="row footer__row">
+
+      <img src="./assets/logo.jpeg" width="120" alt="Logo">
+      <h2>Muhammad Faizan Amjad</h2>
+
+      <div class="footer__social--list">
+        <a href="https://github.com/mfaizanamjad21-png" target="_blank" class="footer__social--link">GitHub</a>
+        <a href="https://www.linkedin.com/in/muhammad-faizan-amjad-023a38280" target="_blank"
+          class="footer__social--link">LinkedIn</a>
+        <a href="mailto:Mfaizanamjad21@gmail.com" class="footer__social--link">Email</a>
+        <a href="./assets/muhammad faizan amjad cv 2026.pdf" download class="footer__social--link">Resume</a>
+      </div>
+
+      <p class="footer__copyright">
+        © 2026 Muhammad Faizan Amjad. All rights reserved.
+      </p>
+
+    </div>
+  </footer>
+
+  <!-- Floating Chat Button -->
+  <div class="chat-btn" onclick="toggleChat()">
+    <img src="assets/chat-icon.png" alt="Chat Icon">
+  </div>
+
+  <!-- Chat Modal -->
+  <div class="chat-modal" id="chatPopup">
+
+    <!-- LEFT SIDE -->
+    <div class="chat-half chat-about">
+      <h3>About Me</h3>
+
+      <div class="chat-profile">
+        <img src="./assets/f1.jpeg" class="chat-profile-img" alt="Faizan">
+        <p><b>Muhammad Faizan Amjad</b><br>Frontend Software Engineer</p>
+      </div>
+
+<p class="chat-about-text">
+  I'm a Frontend Software Engineer focused on clean UI, modern web apps, and solving challenging problems.
+</p>
+
+
+
+      <h4 class="chat-subtitle">My Tech Stack</h4>
+      <div class="chat-icons">
+        <img src="./assets/javascript-1-225993.webp" alt="JavaScript">
+        <img src="./assets/react-3-1175109.webp" alt="React">
+        <img src="./assets/typescript-3521774-2945272.webp" alt="TypeScript">
+        <img src="./assets/vue-282497.webp" alt="Vue">
+        <img src="./assets/nuxt-dot-js-3628959-3030184.webp" alt="Nuxt">
+        <img src="./assets/mobx.png" alt="MobX">
+      </div>
+
+      <h4 class="chat-subtitle">Social & Contact</h4>
+      <div class="chat-icons">
+        <a href="https://www.linkedin.com/in/muhammad-faizan-amjad-023a38280/" target="_blank">
+          <img src="./assets/linkdin.png" alt="LinkedIn">
+        </a>
+
+        <a href="tel:9195398330">
+          <img src="./assets/phone logo.jpeg" alt="Phone">
+        </a>
+
+        <a href="https://github.com/mfaizanamjad21-png" target="_blank">
+          <img src="./assets/github.png" alt="GitHub">
+        </a>
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="chat-half chat-contact">
+      <h3>Send a Message</h3>
+
+      <form id="contactForm">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit" class="chat-send-btn">Send it my way</button>
+      </form>
+    </div>
+
+  </div>
+
+<div id="submissionPopup" class="popup">
+  <div class="popup-content">
+    <div class="success-check">
+      <span class="checkmark"></span>
+    </div>
+
+    <p>Thank you for submitting the message! You'll be getting a response back soon.</p>
+
+    <button onclick="closePopup()" class="popup-btn">Okay</button>
+  </div>
 </div>
 
-<!-- Chat Popup -->
-<div class="chat-popup" id="chatPopup">
-
-  <div class="chat-history">
-    <h3>About Me</h3>
-
-    <div class="chat-profile">
-      <img src="./assets/f1.jpeg" class="chat-profile-img" alt="Faizan">
-      <p><b>Muhammad Faizan Amjad</b><br>Frontend Software Engineer</p>
-    </div>
-
-    <h4 class="chat-subtitle">My Tech Stack</h4>
-    <div class="chat-icons">
-      <img src="./assets/javascript-1-225993.webp" alt="JavaScript">
-      <img src="./assets/react-3-1175109.webp" alt="React">
-      <img src="./assets/typescript-3521774-2945272.webp" alt="TypeScript">
-      <img src="./assets/vue-282497.webp" alt="Vue">
-      <img src="./assets/nuxt-dot-js-3628959-3030184.webp" alt="Nuxt">
-      <img src="./assets/mobx.png" alt="MobX">
-    </div>
-
-<h4 class="chat-subtitle">My Social & Files</h4>
-<div class="chat-icons">
-
-  <a href="https://www.linkedin.com/in/muhammad-faizan-amjad-023a38280/" target="_blank">
-    <img src="./assets/linkdin.png" alt="LinkedIn">
-  </a>
-
-  <a href="tel:9195398330">
-    <img src="./assets/phone logo.jpeg" alt="Phone">
-  </a>
-
-  <a href="https://github.com/mfaizanamjad21-png" target="_blank">
-    <img src="./assets/github.png" alt="GitHub">
-  </a>
-
-</div>
-
-
-  <form id="contactForm">
-    <input type="email" name="email" placeholder="Your Email" required>
-    <textarea name="message" placeholder="Your Message" required></textarea>
-    <button type="submit" class="chat-send-btn">Send</button>
-  </form>
-
-</div>
-
-
-<script>
-  function toggleChat() {
-    const popup = document.getElementById("chatPopup");
-    popup.classList.toggle("show-chat");
-  }
-</script>
+  <script>
+    function toggleChat() {
+      const popup = document.getElementById("chatPopup");
+      popup.classList.toggle("show-chat");
+    }
+  </script>
 
 </body>
 </html>

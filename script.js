@@ -1,49 +1,31 @@
-// Chat popup toggle
+// ===========================
+// Chat Popup Toggle
+// ===========================
 function toggleChat() {
   const popup = document.getElementById("chatPopup");
   popup.classList.toggle("show-chat");
 }
 
-// Modal open
-function openModal() {
-  document.getElementById("modalOverlay").classList.add("show");
-  document.getElementById("modalBox").classList.add("show");
+// ===========================
+// Form Submission Popup
+// ===========================
+
+// Show the thank‑you popup
+function showPopup() {
+  const popup = document.getElementById("submissionPopup");
+  popup.classList.add("popup-show");
 }
 
-// Modal close
-function closeModal() {
-  const modal = document.getElementById("modalBox");
-  modal.classList.add("hide");
-
-  setTimeout(() => {
-    document.getElementById("modalOverlay").classList.remove("show");
-    modal.classList.remove("show", "hide");
-  }, 300);
+// Close the popup
+function closePopup() {
+  const popup = document.getElementById("submissionPopup");
+  popup.classList.remove("popup-show");
 }
 
-// EmailJS Success Popup
-function showSuccess() {
-  const popup = document.getElementById("successPopup");
-  popup.classList.add("show");
+// Handle form submission
+document.getElementById("contactForm").addEventListener("submit", function (e) {
+  e.preventDefault(); // Prevent page reload
 
-  setTimeout(() => {
-    popup.classList.add("hide");
-  }, 1800);
-
-  setTimeout(() => {
-    popup.classList.remove("show", "hide");
-  }, 2400);
-}
-
-// EmailJS Form Submission
-document.getElementById("contactForm").addEventListener("submit", function(e) {
-  e.preventDefault();
-
-  // Simulate EmailJS success
-  showSuccess();
-  openModal();
-
-  setTimeout(() => {
-    closeModal();
-  }, 2000);
+  showPopup();        // Show thank‑you message
+  this.reset();       // Clear form fields
 });

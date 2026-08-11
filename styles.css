@@ -49,7 +49,6 @@ nav {
 
 #perosoal-logo {
   width: 65px;
-  height: auto;
   object-fit: contain;
 }
 
@@ -67,7 +66,7 @@ nav {
 }
 
 .nav__link--anchor:hover {
-  color: var(--orange);
+  opacity: 0.7;
 }
 
 .theme-toggle {
@@ -88,15 +87,13 @@ nav {
    =========================== */
 #about-me {
   padding: 80px 40px;
+  text-align: center;
   display: flex;
   justify-content: center;
-  align-items: center;
-  text-align: center;
 }
 
 .about-me__info--container {
   max-width: 700px;
-  margin: auto;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -124,6 +121,24 @@ nav {
 
 .text--purple {
   color: var(--orange);
+}
+
+.name-highlight {
+  position: relative;
+  padding: 6px 12px;
+  border-radius: 12px;
+  font-weight: 600;
+  color: var(--orange);
+}
+
+.name-highlight::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 122, 0, 0.15);
+  border-radius: 14px;
+  transform: rotate(-2deg);
+  z-index: -1;
 }
 
 .about-me__info--para {
@@ -188,11 +203,11 @@ nav {
 }
 
 .language a {
-  display: inline-block;
   margin-top: 10px;
+  display: inline-block;
   color: var(--orange);
-  text-decoration: none;
   font-weight: 500;
+  text-decoration: none;
 }
 
 /* ===========================
@@ -258,7 +273,6 @@ nav {
 }
 
 .certificate__btn {
-  display: inline-block;
   margin-top: 15px;
   padding: 10px 18px;
   background: var(--orange);
@@ -306,39 +320,6 @@ footer {
 }
 
 /* ===========================
-   FLOATING SHAPES
-   =========================== */
-.shape {
-  position: absolute;
-  width: 45px;
-  opacity: 0.85;
-  z-index: 2;
-  animation: float 6s ease-in-out infinite;
-}
-
-.shape-arrow {
-  top: 20%;
-  left: 10%;
-}
-
-.shape-circle {
-  bottom: 15%;
-  left: 50%;
-  transform: translateX(-50%);
-}
-
-.shape-zigzag {
-  top: 25%;
-  right: 12%;
-}
-
-@keyframes float {
-  0% { transform: translateY(0); }
-  50% { transform: translateY(-18px); }
-  100% { transform: translateY(0); }
-}
-
-/* ===========================
    FLOATING CHAT BUTTON
    =========================== */
 .chat-btn {
@@ -366,54 +347,114 @@ footer {
 }
 
 /* ===========================
-   CHAT POPUP
+   CHAT MODAL
    =========================== */
-.chat-popup {
+.chat-modal {
   position: fixed;
-  bottom: 110px;
-  right: 25px;
-  width: 280px;
-  background: var(--white);
-  padding: 20px;
-  border-radius: 12px;
+  top: 50%;
+  right: 50%;
+  transform: translate(50%, -50%);
+  width: 650px;
+  height: 520px;
+  background: #fff;
+  border-radius: 18px;
   box-shadow: var(--shadow-lg);
   display: none;
-  flex-direction: column;
+  overflow: hidden;
   z-index: 999;
 }
 
-.chat-popup.show-chat {
+.chat-modal.show-chat {
   display: flex;
 }
 
-.chat-popup h3 {
-  margin-bottom: 15px;
-  color: var(--orange);
-  text-align: center;
+.chat-half {
+  width: 50%;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  overflow-y: auto;
 }
 
-.chat-popup input,
-.chat-popup textarea {
-  width: 100%;
-  padding: 10px;
-  margin-bottom: 12px;
-  border: 1px solid #ddd;
-  border-radius: 6px;
+.chat-half::-webkit-scrollbar {
+  width: 0;
+}
+
+.chat-about {
+  background: #f7f7f7;
+  border-right: 1px solid #eee;
+}
+
+.chat-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.chat-profile-img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--orange);
+}
+
+.chat-about-text {
   font-size: 14px;
+  color: var(--gray);
+  line-height: 1.55;
 }
 
-.chat-popup textarea {
-  height: 80px;
+.chat-subtitle {
+  font-size: 16px;
+  color: var(--orange);
+}
+
+.chat-icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.chat-icons img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  border-radius: 6px;
+  background: #fff;
+  padding: 5px;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.3s ease;
+}
+
+.chat-icons img:hover {
+  transform: scale(1.1);
+}
+
+.chat-contact input,
+.chat-contact textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.chat-contact textarea {
+  height: 130px;
   resize: none;
 }
 
 .chat-send-btn {
   width: 100%;
-  padding: 10px;
+  padding: 14px;
   background: var(--orange);
-  color: var(--white);
+  color: #fff;
   border: none;
-  border-radius: 6px;
+  border-radius: 8px;
+  font-size: 16px;
   cursor: pointer;
   transition: var(--transition);
 }
@@ -422,92 +463,103 @@ footer {
   background: #e56d00;
 }
 
-.chat-history {
-  background: #fff7f0;
-  padding: 12px;
-  border-radius: 8px;
-  margin-bottom: 15px;
-  border-left: 4px solid var(--orange);
-  text-align: left;
-}
-
-.chat-history h3 {
-  color: var(--orange);
-  margin-bottom: 8px;
-  font-size: 18px;
-}
-
-.chat-history p {
-  font-size: 14px;
-  color: var(--gray);
-  line-height: 1.4;
-}
-
-.chat-profile {
+/* ===========================
+   POPUP MESSAGE
+   =========================== */
+.popup {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
   display: flex;
+  justify-content: center;
   align-items: center;
-  gap: 12px;
+  visibility: hidden;
+  opacity: 0;
+  transition: 0.3s ease;
+  z-index: 9999;
+}
+
+.popup-show {
+  visibility: visible;
+  opacity: 1;
+}
+
+.popup-content {
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: var(--shadow-lg);
+  max-width: 350px;
+}
+
+.popup-content p {
+  font-size: 15px;
+  color: var(--gray);
+  margin-bottom: 20px;
+}
+
+.popup-btn {
+  padding: 10px 18px;
+  background: var(--orange);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: var(--transition);
+}
+
+.popup-btn:hover {
+  background: #e56d00;
+}
+
+/* ===========================
+   SUCCESS CHECKMARK
+   =========================== */
+.success-check {
+  display: flex;
+  justify-content: center;
   margin-bottom: 15px;
 }
 
-.chat-profile-img {
+.checkmark {
   width: 55px;
   height: 55px;
   border-radius: 50%;
-  object-fit: cover;
-  border: 3px solid var(--orange);
+  background: #4CAF50;
+  position: relative;
+  animation: popIn 0.4s ease forwards;
 }
 
-.chat-subtitle {
-  margin-top: 15px;
-  margin-bottom: 8px;
-  font-size: 15px;
-  color: var(--orange);
+.checkmark::after {
+  content: "";
+  position: absolute;
+  left: 16px;
+  top: 14px;
+  width: 18px;
+  height: 35px;
+  border-right: 4px solid #fff;
+  border-bottom: 4px solid #fff;
+  transform: rotate(45deg) scale(0);
+  transform-origin: center;
+  animation: drawCheck 0.4s ease 0.3s forwards;
 }
 
-.chat-icons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-bottom: 15px;
+@keyframes popIn {
+  0% { transform: scale(0); }
+  80% { transform: scale(1.15); }
+  100% { transform: scale(1); }
 }
 
-.chat-icons img {
-  width: 40px;
-  height: 40px;
-  object-fit: contain;
-  border-radius: 6px;
-  background: #fff;
-  padding: 4px;
-  box-shadow: var(--shadow-sm);
-}
-
-
-/* ===========================
-   RESPONSIVE
-   =========================== */
-@media (max-width: 768px) {
-  nav {
-    padding: 15px 20px;
-  }
-
-  .nav__link--list {
-    gap: 20px;
-  }
-
-  #about-me,
-  #languages,
-  #frontend-role,
-  #certificates {
-    padding: 60px 20px;
-  }
+@keyframes drawCheck {
+  0% { transform: rotate(45deg) scale(0); }
+  100% { transform: rotate(45deg) scale(1); }
 }
 
 /* ===========================
    ANIMATIONS
    =========================== */
-
-/* Fade-in */
 .fade-in {
   opacity: 0;
   animation: fadeIn 1.2s ease forwards;
@@ -518,7 +570,6 @@ footer {
   to { opacity: 1; transform: translateY(0); }
 }
 
-/* Slide-up */
 .slide-up {
   opacity: 0;
   animation: slideUp 1s ease forwards;
@@ -529,7 +580,6 @@ footer {
   to { opacity: 1; transform: translateY(0); }
 }
 
-/* Hover pop */
 .hover-pop {
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
@@ -537,51 +587,4 @@ footer {
 .hover-pop:hover {
   transform: translateY(-6px) scale(1.03);
   box-shadow: var(--shadow-lg);
-}
-
-/* ===========================
-   MODAL ANIMATION EFFECTS
-   =========================== */
-
-/* Background overlay */
-.modal-overlay {
-  position: fixed;
-  inset: 0;
-  background: rgba(0,0,0,0.55);
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.35s ease;
-}
-
-.modal-overlay.show {
-  opacity: 1;
-  pointer-events: auto;
-}
-
-/* Modal container */
-.modal-box {
-  position: fixed;
-  bottom: -200px;
-  right: 25px;
-  width: 320px;
-  background: var(--white);
-  padding: 25px;
-  border-radius: 14px;
-  box-shadow: var(--shadow-lg);
-  opacity: 0;
-  transform: translateY(40px);
-  transition: all 0.45s ease;
-}
-
-/* Modal open animation */
-.modal-box.show {
-  opacity: 1;
-  transform: translateY(0);
-  bottom: 110px;
-}
-
-/* Modal close animation */
-.modal-box.hide {
-  opacity: 0;
-  transform: translateY(40px);
 }
