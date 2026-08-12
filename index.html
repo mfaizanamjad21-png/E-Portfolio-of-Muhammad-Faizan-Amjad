@@ -1,16 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Muhammad Faizan Amjad | Portfolio</title>
-  <link rel="stylesheet" href="./styles.css">
-  <script src="scripts.js" crossorigin="anonymous"></script>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Faizan Amjad | Portfolio</title>
+
+    <link rel="stylesheet" href="./styles.css">
+
+    <!-- Main Script -->
+    <script src="script.js" defer></script>
+
+    <!-- EmailJS -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script>
+        (function () {
+            emailjs.init({
+                publicKey: "KMKbGh1Uo8nK62Hki",
+            });
+        })();
+    </script>
 </head>
 
 <body>
+
 
   <!-- Navigation -->
   <header id="landing-page">
@@ -305,15 +318,12 @@
     <!-- RIGHT SIDE -->
     <div class="chat-half chat-contact">
       <h3>Send a Message</h3>
-
-      <form id="contactForm">
-        <input type="text" name="name" placeholder="Your Name" required>
-        <input type="email" name="email" placeholder="Your Email" required>
-        <textarea name="message" placeholder="Your Message" required></textarea>
-        <button type="submit" class="chat-send-btn">Send it my way</button>
-      </form>
-    </div>
-
+<form id="contactForm">
+  <input type="text" name="user_name" placeholder="Your Name" required>
+  <input type="email" name="user_email" placeholder="Your Email" required>
+  <textarea name="message" placeholder="Your Message" required></textarea>
+  <button type="submit" class="chat-send-btn">Send it my way</button>
+</form>
   </div>
 
 <div id="submissionPopup" class="popup">
