@@ -15,6 +15,11 @@
   --transition: all 0.3s ease;
 }
 
+section {
+  padding: 45px 0; /* tighter than 60px */
+}
+
+
 /* ===========================
    RESET
    =========================== */
@@ -86,7 +91,7 @@ nav {
    ABOUT ME
    =========================== */
 #about-me {
-  padding: 80px 40px;
+  padding: 45px 40px;
   text-align: center;
   display: flex;
   justify-content: center;
@@ -166,7 +171,7 @@ nav {
    SKILLS
    =========================== */
 #languages {
-  padding: 80px 40px;
+  padding: 45px 40px;
 }
 
 .section__title {
@@ -214,7 +219,7 @@ nav {
    FRONTEND ROLE
    =========================== */
 #frontend-role {
-  padding: 80px 40px;
+  padding: 45px 40px;
 }
 
 .frontend__description {
@@ -254,36 +259,53 @@ nav {
 /* ===========================
    CERTIFICATES
    =========================== */
-#certificates {
-  padding: 80px 40px;
-}
-
 .certificate__list {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 25px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px; /* SHORTER SPACE BETWEEN CARDS */
+  padding: 10px 0; /* LESS SPACE ABOVE & BELOW */
 }
 
 .certificate {
-  background: var(--white);
-  padding: 25px;
+  background: var(--card-light);
+  padding: 20px; /* slightly smaller padding */
   border-radius: 12px;
-  text-align: center;
-  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-light);
+  box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+body.dark-mode .certificate {
+  background: var(--card-dark);
+  border: 1px solid var(--border-dark);
+  box-shadow: 0 3px 10px rgba(255,255,255,0.06);
+}
+
+.certificate:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(5, 7, 113, 0.1);
+}
+
+.certificate h3 {
+  font-size: 1rem;
+  margin-bottom: 10px;
 }
 
 .certificate__btn {
-  margin-top: 15px;
-  padding: 10px 18px;
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 14px;
   background: var(--orange);
-  color: var(--white);
-  border-radius: 6px;
+  color: #fff;;
+  border-radius: 8px;
+  font-weight: 600;
   text-decoration: none;
-  transition: var(--transition);
+  transition: 0.25s ease;
 }
 
 .certificate__btn:hover {
-  background: #e56d00;
+  opacity: 0.85;
+  transform: translateY(-2px);
 }
 
 /* ===========================
@@ -351,9 +373,9 @@ footer {
    =========================== */
 .chat-modal {
   position: fixed;
-  top: 50%;
-  right: 50%;
-  transform: translate(50%, -50%);
+  left: 50%;
+   top: 50%;
+  transform: translate(-50%, -50%);
   width: 650px;
   height: 520px;
   background: #fff;
@@ -475,7 +497,7 @@ footer {
   align-items: center;
   visibility: hidden;
   opacity: 0;
-  transition: 0.3s ease;
+  transition: opacity .3s ease, transform .3s ease;
   z-index: 9999;
 }
 

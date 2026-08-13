@@ -1,75 +1,92 @@
-// ===============================
-// EmailJS: Contact Form Submission
-// ===============================
-
+/* ===============================
+   DARK MODE TOGGLE
+=============================== */
 document.addEventListener("DOMContentLoaded", () => {
-  const form = document.getElementById("contactForm");
+  const toggleBtn = document.querySelector(".theme-toggle");
 
-  if (form) {
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
-
-      emailjs
-        .sendForm("service_3updbqe", "template_9lub07u", this)
-        .then(() => {
-          // Keep chat open
-          document.getElementById("chatPopup").classList.add("show-chat");
-
-          // Show success popup
-          showSuccess();
-
-          // Reset form
-          this.reset();
-        })
-        .catch(() => {
-          // Keep chat open even on error
-          document.getElementById("chatPopup").classList.add("show-chat");
-
-          // Show error popup
-          showError();
-        });
-    });
-  }
+  toggleBtn.addEventListener("click", () => {
+    document.body.classList.toggle("dark-mode");
+    document.querySelector("nav").classList.toggle("dark-mode");
+    document.querySelector("footer").classList.toggle("dark-mode");
+  });
 });
 
-// ===============================
-// Success Popup
-// ===============================
 
-function showSuccess() {
-  const popup = document.getElementById("submissionPopup");
-  popup.classList.add("show");
-
-  setTimeout(() => popup.classList.add("hide"), 1800);
-  setTimeout(() => popup.classList.remove("show", "hide"), 2400);
+/* ===============================
+   CHAT MODAL
+=============================== */
+function toggleChat() {
+  const modal = document.getElementById("chatPopup");
+  modal.classList.toggle("show-chat");
 }
 
-// ===============================
-// Error Popup
-// ===============================
 
-function showError() {
+/* ===============================
+   POPUP MESSAGE
+=============================== */
+function showPopup() {
   const popup = document.getElementById("submissionPopup");
-  popup.classList.add("show-error");
-
-  setTimeout(() => popup.classList.add("hide-error"), 1800);
-  setTimeout(() => popup.classList.remove("show-error", "hide-error"), 2400);
+  popup.classList.add("popup-show");
 }
-
-// ===============================
-// Close Popup Button
-// ===============================
 
 function closePopup() {
   const popup = document.getElementById("submissionPopup");
-  popup.classList.remove("show", "hide", "show-error", "hide-error");
+  popup.classList.remove("popup-show");
 }
 
-// ===============================
-// Chat Modal Toggle
-// ===============================
 
-function toggleChat() {
-  const popup = document.getElementById("chatPopup");
-  popup.classList.toggle("show-chat");
-}
+/* ===============================
+   EMAILJS FORM SUBMISSION
+=============================== */
+document.addEventListener("DOMContentLoaded", () => {
+  const form = document.getElementById("contactForm");
+
+  if (!form) return;
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    emailjs
+      .sendForm("service_3updbqe", "template_9lub07u", this)
+      .then(() => {
+        showPopup();
+        this.reset();
+      })
+      .catch(() => {
+        showPopup();
+      });
+  });
+});
+
+
+/* ===============================
+   SMOOTH SCROLL (MODERN)
+=============================== */
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+  link.addEventListener("click", function (e) {
+    const target = document.querySelector(this.getAttribute("href"));
+    if (!target) return;
+
+    e.preventDefault();
+    target.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+});
+
+
+/* ===============================
+   ANIMATION ON SCROLL
+=============================== */
+const animatedElements = document.querySelectorAll(".fade-in, .slide-up");
+
+const observer = new IntersectionObserver(
+  entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("animate");
+      }
+    });
+  },
+  { threshold: 0.2 }
+);
+
+animatedElements.forEach(el => observer.observe(el));
