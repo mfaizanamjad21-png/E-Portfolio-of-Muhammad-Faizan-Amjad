@@ -20,6 +20,11 @@ function toggleChat() {
   modal.classList.toggle("show-chat");
 }
 
+function closeChat() {
+  const modal = document.getElementById("chatPopup");
+  modal.classList.remove("show-chat");
+}
+
 
 /* ===============================
    POPUP MESSAGE
@@ -27,11 +32,18 @@ function toggleChat() {
 function showPopup() {
   const popup = document.getElementById("submissionPopup");
   popup.classList.add("popup-show");
+
+  // Auto-close popup + chat after 2 seconds
+  setTimeout(() => {
+    popup.classList.remove("popup-show");
+    closeChat();
+  }, 2000);
 }
 
 function closePopup() {
   const popup = document.getElementById("submissionPopup");
   popup.classList.remove("popup-show");
+  closeChat();
 }
 
 
