@@ -2790,3 +2790,222 @@ body.dark-mode .timeline-content h2,body.dark-mode .education-content h2,body.da
 body.dark-mode .timeline-meta,body.dark-mode .timeline-employment{color:#9aacc6}
 @media(max-width:768px){#experience,#education{padding:68px 20px}.timeline-card,.education-card{padding:22px 18px;grid-template-columns:48px minmax(0,1fr);gap:14px}.timeline-mark,.education-icon{width:46px;height:46px;border-radius:12px}.timeline-topline,.education-title-row{flex-direction:column;gap:9px}.timeline-tag,.education-status{align-self:flex-start}}
 @media(max-width:480px){.timeline-card,.education-card{grid-template-columns:1fr}}
+
+
+/* =========================================================
+   MINIMALIST PROFESSIONAL REFINEMENT — BLUE PALETTE
+   Appended overrides keep the original structure and features.
+========================================================= */
+
+:root {
+  --orange: #2563eb;
+  --orange-dark: #1d4ed8;
+  --orange-light: #eff6ff;
+  --dark: #10213d;
+  --dark-soft: #263a59;
+  --gray: #53647d;
+  --gray-light: #71819a;
+  --light-bg: #f7f9fc;
+  --white: #ffffff;
+  --border: #e4eaf2;
+  --shadow-sm: 0 3px 12px rgba(15, 35, 75, 0.035);
+  --shadow-md: 0 10px 28px rgba(15, 35, 75, 0.065);
+  --shadow-lg: 0 16px 38px rgba(15, 35, 75, 0.09);
+}
+
+body {
+  letter-spacing: -0.01em;
+}
+
+.skip-link {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  z-index: 2000;
+  padding: 10px 14px;
+  transform: translateY(-150%);
+  border-radius: 8px;
+  background: #1d4ed8;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+.skip-link:focus { transform: translateY(0); }
+
+nav {
+  min-height: 72px;
+  padding: 10px clamp(18px, 4vw, 52px);
+  box-shadow: 0 2px 12px rgba(15, 35, 75, 0.025);
+}
+#perosoal-logo { width: 52px; height: 52px; border-radius: 10px; }
+.nav__right { gap: clamp(12px, 2vw, 26px); }
+.nav__link--list { gap: clamp(12px, 1.8vw, 25px); }
+.nav__link--anchor { font-size: .86rem; font-weight: 550; }
+
+#about-me {
+  min-height: 610px;
+  padding: 88px 24px 82px;
+  background: linear-gradient(180deg, #f8faff 0%, #fff 100%);
+}
+.about-me__picture--mask {
+  width: 150px;
+  height: 150px;
+  margin-bottom: 24px;
+  border-width: 3px;
+  box-shadow: 0 8px 24px rgba(37, 99, 235, .12);
+}
+.about-me__info--title {
+  margin-bottom: 10px;
+  font-size: clamp(2.25rem, 5vw, 3.65rem);
+  font-weight: 750;
+}
+#about-me h2 { margin-top: 8px; }
+.about-me__info--para {
+  max-width: 700px;
+  font-size: 1rem;
+  line-height: 1.85;
+}
+.section__title {
+  font-size: clamp(1.9rem, 3.5vw, 2.55rem);
+  font-weight: 750;
+}
+#frontend-role, #languages, #projects, #certificates, #contact,
+#experience, #education {
+  padding-top: clamp(68px, 7vw, 92px);
+  padding-bottom: clamp(68px, 7vw, 92px);
+}
+#frontend-role, #experience, #certificates { background: #f7f9fc; }
+#education, #languages, #projects { background: #fff; }
+
+.highlight, .language, .project, .certificate,
+.timeline-card, .education-card {
+  border-radius: 14px;
+  box-shadow: 0 3px 14px rgba(15, 35, 75, .035);
+}
+.highlight:hover, .language:hover, .project:hover, .certificate:hover,
+.timeline-card:hover, .education-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(37, 99, 235, .075);
+}
+.language__list {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+.language {
+  min-height: 155px;
+  padding: 22px 16px;
+}
+.language i { margin-bottom: 12px; font-size: 2.65rem; }
+.language p { font-size: .96rem; }
+
+.project__list { gap: 20px; }
+.project {
+  min-height: 350px;
+  padding: 28px;
+  border-radius: 14px;
+}
+.project__type { border-radius: 5px; }
+.project__title { font-size: 1.35rem; }
+
+.certificate__list {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+.certificate {
+  min-height: 205px;
+  padding: 22px 20px;
+  border-radius: 13px;
+}
+.certificate h3 { font-size: .94rem; line-height: 1.5; }
+.certificate__btn {
+  padding: 9px 13px;
+  border-radius: 8px;
+  font-size: .78rem;
+}
+.timeline-card, .education-card {
+  padding: 24px;
+  border-radius: 14px;
+}
+.section-eyebrow { letter-spacing: .13em; }
+.timeline-tag, .education-status {
+  border-radius: 7px;
+}
+#contact {
+  background: #f4f8ff;
+}
+footer { border-top: 1px solid #e4eaf2; }
+
+body.dark-mode {
+  --dark: #edf4ff;
+  --dark-soft: #d7e4f7;
+  --gray: #b2c1d6;
+  --gray-light: #91a4c0;
+  --light-bg: #0b172a;
+  --white: #10213a;
+  --border: #263b59;
+  background: #081326;
+}
+body.dark-mode #about-me {
+  background: linear-gradient(180deg, #0b1930 0%, #081326 100%);
+}
+body.dark-mode #frontend-role,
+body.dark-mode #experience,
+body.dark-mode #certificates { background: #0d1a30; }
+body.dark-mode #education,
+body.dark-mode #languages,
+body.dark-mode #projects { background: #081326; }
+body.dark-mode #contact { background: #0b1930; }
+body.dark-mode .timeline-card,
+body.dark-mode .education-card,
+body.dark-mode .highlight,
+body.dark-mode .language,
+body.dark-mode .project,
+body.dark-mode .certificate {
+  background: #12223c;
+  border-color: #263b59;
+}
+body.dark-mode .timeline-content h2,
+body.dark-mode .education-content h2,
+body.dark-mode .timeline-company,
+body.dark-mode .education-degree { color: #e8f0fc; }
+body.dark-mode .timeline-meta,
+body.dark-mode .timeline-details,
+body.dark-mode .section-intro { color: #a8b8d0; }
+body.dark-mode footer { border-color: #263b59; }
+
+@media (max-width: 1100px) {
+  .nav__link--list { gap: 12px; }
+  .nav__link--anchor { font-size: .8rem; }
+  .nav__right { gap: 12px; }
+  .certificate__list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 800px) {
+  .language__list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .certificate__list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  nav { align-items: center; gap: 12px; }
+  .nav__right { min-width: 0; }
+  .nav__link--list {
+    max-width: calc(100vw - 115px);
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: thin;
+    padding: 8px 2px;
+  }
+}
+@media (max-width: 560px) {
+  section { padding-left: 18px; padding-right: 18px; }
+  .language__list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .certificate__list { grid-template-columns: 1fr; }
+  .certificate { min-height: 170px; }
+  .project__list { grid-template-columns: 1fr; }
+  .project { min-height: auto; padding: 23px; }
+  .timeline-card, .education-card { grid-template-columns: 1fr; }
+  .timeline-mark, .education-icon { width: 42px; height: 42px; }
+  nav { padding: 9px 12px; }
+  #perosoal-logo { width: 42px; height: 42px; }
+  .nav__link--list { max-width: calc(100vw - 95px); gap: 13px; }
+  .nav__link--anchor { font-size: .76rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
