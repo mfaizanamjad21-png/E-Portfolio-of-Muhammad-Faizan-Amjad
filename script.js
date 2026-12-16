@@ -1,31 +1,36 @@
-
 /* =========================================================
    PREMIUM PORTFOLIO JAVASCRIPT
-   Features: Theme, Chat, EmailJS, Animations, Certificates
+   Features: Theme, Chat, EmailJS, Animations, Certificates,
+             Smooth Scrolling, Back to Top, Navigation
 ========================================================= */
 
 "use strict";
 
-
 /* =========================================================
-   GLOBAL CONFIGURATION
+   1. CONFIGURATION
 ========================================================= */
 
 const Portfolio = {
     themeKey: "faizan-portfolio-theme",
-    popupDuration: 3000,
-    animationThreshold: 0.15
+    popupDuration: 3500,
+    animationThreshold: 0.15,
+
+    // EmailJS public configuration.
+    // If you refresh your EmailJS keys, replace this public key.
+    emailJsPublicKey: "V56qwXcn1E9Q2_sZg",
+    emailJsServiceId: "service_3updbqe",
+    emailJsTemplateId: "template_9lub07u"
 };
 
 let popupTimer = null;
-
+let isEmailFormSending = false;
 
 /* =========================================================
-   DOM INITIALIZATION
+   2. INITIALIZE ALL FEATURES
 ========================================================= */
 
 document.addEventListener("DOMContentLoaded", () => {
-
+    initializeEmailJS();
     initializeTheme();
     initializeChat();
     initializeEmailForm();
@@ -34,16 +39,38 @@ document.addEventListener("DOMContentLoaded", () => {
     initializeCertificateFilters();
     initializeBackToTop();
     initializeNavigation();
-
 });
 
+/* =========================================================
+   3. EMAILJS INITIALIZATION
+========================================================= */
+
+function initializeEmailJS() {
+    if (typeof emailjs === "undefined") {
+        console.error(
+            "EmailJS SDK is unavailable. Check that the EmailJS CDN script loads before script.js."
+        );
+        return false;
+    }
+
+    try {
+        emailjs.init({
+            publicKey: Portfolio.emailJsPublicKey
+        });
+
+        console.info("EmailJS initialized successfully.");
+        return true;
+    } catch (error) {
+        console.error("EmailJS initialization failed:", error);
+        return false;
+    }
+}
 
 /* =========================================================
-   1. ADVANCED DARK / LIGHT MODE
+   4. DARK / LIGHT THEME
 ========================================================= */
 
 function initializeTheme() {
-
     const toggleBtn = document.querySelector(".theme-toggle");
     const nav = document.querySelector("nav");
     const footer = document.querySelector("footer");
@@ -56,15 +83,13 @@ function initializeTheme() {
         savedTheme =
             localStorage.getItem(Portfolio.themeKey) || "light";
     } catch (error) {
-        console.warn("Theme preference could not be loaded.");
+        console.warn("Theme preference could not be loaded.", error);
     }
 
     function applyTheme(theme) {
-
         const isDark = theme === "dark";
 
         document.body.classList.toggle("dark-mode", isDark);
-
         nav?.classList.toggle("dark-mode", isDark);
         footer?.classList.toggle("dark-mode", isDark);
 
@@ -81,165 +106,128 @@ function initializeTheme() {
         try {
             localStorage.setItem(Portfolio.themeKey, theme);
         } catch (error) {
-            console.warn("Theme preference could not be saved.");
+            console.warn("Theme preference could not be saved.", error);
         }
-
     }
 
     applyTheme(savedTheme);
 
     toggleBtn.addEventListener("click", () => {
-
         const isDark =
             document.body.classList.contains("dark-mode");
 
         applyTheme(isDark ? "light" : "dark");
-
     });
-
 }
 
-
 /* =========================================================
-   2. ADVANCED CHAT MODAL
+   5. CHAT MODAL
 ========================================================= */
 
 function initializeChat() {
-
     const modal = document.getElementById("chatPopup");
     const chatButton = document.querySelector(".chat-btn");
 
     if (!modal) return;
 
-    // Keyboard support for floating chat button
-
+    // The button already has onclick="toggleChat()" in the HTML.
+    // This listener adds keyboard support without toggling twice.
     chatButton?.addEventListener("keydown", (event) => {
-
-        if (event.key === "Enter" || event.key === " ") {
-
+        if (
+            (event.key === "Enter" || event.key === " ") &&
+            event.target !== chatButton
+        ) {
             event.preventDefault();
             toggleChat();
-
         }
-
     });
 
-    // Close chat with Escape
-
     document.addEventListener("keydown", (event) => {
-
         if (
             event.key === "Escape" &&
             modal.classList.contains("show-chat")
         ) {
             closeChat();
         }
-
     });
-
-    // Close chat when clicking outside
 
     document.addEventListener("click", (event) => {
-
         if (!modal.classList.contains("show-chat")) return;
 
-        const clickedInside =
-            modal.contains(event.target);
+        const clickedInsideModal = modal.contains(event.target);
+        const clickedChatButton =
+            chatButton && chatButton.contains(event.target);
 
-        const clickedButton =
-            chatButton?.contains(event.target);
-
-        if (!clickedInside && !clickedButton) {
+        if (!clickedInsideModal && !clickedChatButton) {
             closeChat();
         }
-
     });
-
 }
 
-
-// Open / close chat
-
 function toggleChat() {
-
     const modal = document.getElementById("chatPopup");
 
     if (!modal) return;
 
     modal.classList.toggle("show-chat");
-
 }
-
 
 function closeChat() {
-
-    const modal = document.getElementById("chatPopup");
-
-    modal?.classList.remove("show-chat");
-
+    document
+        .getElementById("chatPopup")
+        ?.classList.remove("show-chat");
 }
 
-
 /* =========================================================
-   3. SUCCESS / ERROR POPUP
+   6. SUCCESS / ERROR POPUP
 ========================================================= */
 
 function showPopup(message, isSuccess = true) {
-
     const popup = document.getElementById("submissionPopup");
 
-    if (!popup) return;
+    if (!popup) {
+        // Keep feedback visible even if the confirmation popup is absent.
+        window.alert(message);
+        return;
+    }
 
     const messageElement =
         popup.querySelector(".popup-content p");
 
     if (messageElement) {
-
         messageElement.textContent = message;
-
     }
 
     popup.classList.add("popup-show");
-
     popup.setAttribute("role", "alert");
-
     popup.setAttribute("aria-live", "polite");
-
-    popup.dataset.status =
-        isSuccess ? "success" : "error";
+    popup.dataset.status = isSuccess ? "success" : "error";
 
     clearTimeout(popupTimer);
 
-    popupTimer = setTimeout(() => {
-
-        popup.classList.remove("popup-show");
-
-        closeChat();
-
-    }, Portfolio.popupDuration);
-
+    // Keep error messages visible until the visitor closes them.
+    if (isSuccess) {
+        popupTimer = setTimeout(() => {
+            popup.classList.remove("popup-show");
+            closeChat();
+        }, Portfolio.popupDuration);
+    }
 }
 
-
 function closePopup() {
-
     const popup = document.getElementById("submissionPopup");
 
     popup?.classList.remove("popup-show");
 
     clearTimeout(popupTimer);
-
-    closeChat();
-
+    popupTimer = null;
 }
 
-
 /* =========================================================
-   4. ADVANCED EMAILJS CONTACT FORM
+   7. EMAILJS CONTACT FORM
 ========================================================= */
 
 function initializeEmailForm() {
-
     const form = document.getElementById("contactForm");
 
     if (!form) return;
@@ -247,51 +235,45 @@ function initializeEmailForm() {
     const submitButton =
         form.querySelector('button[type="submit"]');
 
-    const originalButtonText =
-        submitButton?.innerHTML || "Send Message";
+    if (!submitButton) {
+        console.error("Contact form submit button was not found.");
+        return;
+    }
+
+    const originalButtonHTML = submitButton.innerHTML;
 
     form.addEventListener("submit", async (event) => {
-
         event.preventDefault();
 
-        if (!form.checkValidity()) {
+        if (isEmailFormSending) return;
 
+        if (!form.checkValidity()) {
             form.reportValidity();
             return;
-
         }
-
-        // Check EmailJS availability
 
         if (typeof emailjs === "undefined") {
-
             showPopup(
-                "Email service is currently unavailable. Please try again later.",
+                "The email service could not load. Please refresh the page or contact me directly at Mfaizanamjad21@gmail.com.",
                 false
             );
-
             return;
-
         }
 
-        // Prevent multiple submissions
-
-        if (submitButton) {
-
-            submitButton.disabled = true;
-
-            submitButton.innerHTML =
-                '<i class="fa-solid fa-spinner fa-spin"></i> Sending...';
-
-        }
+        isEmailFormSending = true;
+        submitButton.disabled = true;
+        submitButton.setAttribute("aria-busy", "true");
+        submitButton.innerHTML =
+            '<i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i> Sending...';
 
         try {
-
-            await emailjs.sendForm(
-                "service_3updbqe",
-                "template_9lub07u",
+            const response = await emailjs.sendForm(
+                Portfolio.emailJsServiceId,
+                Portfolio.emailJsTemplateId,
                 form
             );
+
+            console.info("EmailJS message sent:", response);
 
             form.reset();
 
@@ -299,46 +281,31 @@ function initializeEmailForm() {
                 "Thank you for reaching out! Your message was sent successfully. I'll get back to you soon.",
                 true
             );
-
         } catch (error) {
-
-            console.error("EmailJS submission error:", error);
+            console.error("EmailJS submission failed:", error);
 
             showPopup(
-                "Sorry, your message could not be sent. Please try again or contact me by email.",
+                "Sorry, your message could not be sent. Please try again or email me directly at Mfaizanamjad21@gmail.com.",
                 false
             );
-
         } finally {
-
-            if (submitButton) {
-
-                submitButton.disabled = false;
-
-                submitButton.innerHTML =
-                    originalButtonText;
-
-            }
-
+            isEmailFormSending = false;
+            submitButton.disabled = false;
+            submitButton.removeAttribute("aria-busy");
+            submitButton.innerHTML = originalButtonHTML;
         }
-
     });
-
 }
 
-
 /* =========================================================
-   5. SMOOTH SCROLL NAVIGATION
+   8. SMOOTH SCROLL NAVIGATION
 ========================================================= */
 
 function initializeSmoothScroll() {
-
     const links = document.querySelectorAll('a[href^="#"]');
 
     links.forEach((link) => {
-
         link.addEventListener("click", (event) => {
-
             const href = link.getAttribute("href");
 
             if (!href || href === "#") return;
@@ -351,61 +318,41 @@ function initializeSmoothScroll() {
             event.preventDefault();
 
             target.scrollIntoView({
-
                 behavior: window.matchMedia(
                     "(prefers-reduced-motion: reduce)"
                 ).matches ? "auto" : "smooth",
-
                 block: "start"
-
             });
-
         });
-
     });
-
 }
 
-
 /* =========================================================
-   6. ADVANCED SCROLL REVEAL ANIMATIONS
+   9. SCROLL REVEAL ANIMATIONS
 ========================================================= */
 
 function initializeScrollAnimations() {
-
     const animatedElements = document.querySelectorAll(
         ".fade-in, .slide-up, .highlight, .project, .cert-card, .certificate, .language"
     );
 
     if (!animatedElements.length) return;
 
-    // Fallback for older browsers
-
     if (!("IntersectionObserver" in window)) {
-
         animatedElements.forEach((element) => {
             element.classList.add("animate");
         });
-
         return;
-
     }
 
     const observer = new IntersectionObserver(
         (entries, currentObserver) => {
-
             entries.forEach((entry) => {
-
                 if (entry.isIntersecting) {
-
                     entry.target.classList.add("animate");
-
                     currentObserver.unobserve(entry.target);
-
                 }
-
             });
-
         },
         {
             threshold: Portfolio.animationThreshold,
@@ -414,20 +361,15 @@ function initializeScrollAnimations() {
     );
 
     animatedElements.forEach((element) => {
-
         observer.observe(element);
-
     });
-
 }
 
-
 /* =========================================================
-   7. ADVANCED CERTIFICATE FILTERING
+   10. CERTIFICATE FILTERING AND SEARCH
 ========================================================= */
 
 function initializeCertificateFilters() {
-
     const sortSelect =
         document.getElementById("certificate-sort");
 
@@ -437,12 +379,8 @@ function initializeCertificateFilters() {
     const emptyMessage =
         document.getElementById("certificate-empty");
 
-    // Optional search input
-
     const searchInput =
         document.getElementById("certificate-search");
-
-    // Optional results counter
 
     const resultsCounter =
         document.getElementById("certificate-count");
@@ -450,7 +388,6 @@ function initializeCertificateFilters() {
     if (!certificateCards.length) return;
 
     function filterCertificates() {
-
         const selectedCategory =
             sortSelect?.value || "all";
 
@@ -460,7 +397,6 @@ function initializeCertificateFilters() {
         let visibleCount = 0;
 
         certificateCards.forEach((card) => {
-
             const category = card.dataset.category || "";
 
             const title =
@@ -470,7 +406,6 @@ function initializeCertificateFilters() {
                 card.querySelector("p")?.textContent.toLowerCase() || "";
 
             const matchesCategory =
-                !selectedCategory ||
                 selectedCategory === "all" ||
                 category === selectedCategory;
 
@@ -489,66 +424,44 @@ function initializeCertificateFilters() {
             card.hidden = !shouldShow;
 
             if (shouldShow) visibleCount++;
-
         });
 
         if (emptyMessage) {
-
             emptyMessage.hidden = visibleCount > 0;
 
             if (visibleCount === 0) {
-
                 emptyMessage.textContent =
                     "No certificates found. Try another category or search.";
-
             }
-
         }
 
         if (resultsCounter) {
-
             resultsCounter.textContent =
                 `${visibleCount} certificate${visibleCount !== 1 ? "s" : ""} found`;
-
         }
-
     }
 
-    sortSelect?.addEventListener(
-        "change",
-        filterCertificates
-    );
-
-    searchInput?.addEventListener(
-        "input",
-        filterCertificates
-    );
-
-    // Initial state
+    sortSelect?.addEventListener("change", filterCertificates);
+    searchInput?.addEventListener("input", filterCertificates);
 
     filterCertificates();
-
 }
 
-
 /* =========================================================
-   8. BACK TO TOP BUTTON
+   11. BACK TO TOP BUTTON
 ========================================================= */
 
 function initializeBackToTop() {
-
     const backToTop =
         document.getElementById("back-to-top");
 
     if (!backToTop) return;
 
     function updateButton() {
-
         backToTop.classList.toggle(
             "visible",
             window.scrollY > 400
         );
-
     }
 
     window.addEventListener(
@@ -558,38 +471,31 @@ function initializeBackToTop() {
     );
 
     backToTop.addEventListener("click", () => {
-
         window.scrollTo({
-
             top: 0,
-            behavior: "smooth"
-
+            behavior: window.matchMedia(
+                "(prefers-reduced-motion: reduce)"
+            ).matches ? "auto" : "smooth"
         });
-
     });
 
     updateButton();
-
 }
 
-
 /* =========================================================
-   9. NAVIGATION SCROLL EFFECT
+   12. NAVIGATION SCROLL EFFECT
 ========================================================= */
 
 function initializeNavigation() {
-
     const nav = document.querySelector("nav");
 
     if (!nav) return;
 
     function updateNavigation() {
-
         nav.classList.toggle(
             "nav-scrolled",
             window.scrollY > 40
         );
-
     }
 
     window.addEventListener(
@@ -599,6 +505,4 @@ function initializeNavigation() {
     );
 
     updateNavigation();
-
 }
-
