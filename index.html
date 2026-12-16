@@ -57,17 +57,7 @@
     }
   </style>
 
-  <script>
-    window.addEventListener("DOMContentLoaded", function () {
-      if (window.emailjs) {
-        emailjs.init({
-          publicKey: "KMKbGh1Uo8nK62Hki"
-        });
-      }
-    });
-  </script>
-
-  <script src="./script.js" defer></script>
+<script src="./script.js" defer></script>
 </head>
 
 <body>
@@ -1398,19 +1388,7 @@
   <!-- TYPING ANIMATION -->
 
   <script>
-    function closePopup() {
-      const popup = document.getElementById("submissionPopup");
-
-      if (popup) {
-        popup.classList.remove(
-          "popup-show",
-          "show-popup",
-          "active"
-        );
-      }
-    }
-
-    document.addEventListener("DOMContentLoaded", function () {
+document.addEventListener("DOMContentLoaded", function () {
 
       const nameElement = document.getElementById("typingName");
       const introElement = document.getElementById("typingIntroduction");

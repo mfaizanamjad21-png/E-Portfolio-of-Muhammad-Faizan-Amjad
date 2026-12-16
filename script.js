@@ -1,6 +1,7 @@
+
 /* =========================================================
    PREMIUM PORTFOLIO JAVASCRIPT
-   Features: Theme, Chat, EmailJS, Animations, Certificates,
+   Features: Theme, EmailJS, Animations, Certificates,
              Smooth Scrolling, Back to Top, Navigation
 ========================================================= */
 
@@ -16,7 +17,6 @@ const Portfolio = {
     animationThreshold: 0.15,
 
     // EmailJS public configuration.
-    // If you refresh your EmailJS keys, replace this public key.
     emailJsPublicKey: "V56qwXcn1E9Q2_sZg",
     emailJsServiceId: "service_3updbqe",
     emailJsTemplateId: "template_9lub07u"
@@ -32,7 +32,6 @@ let isEmailFormSending = false;
 document.addEventListener("DOMContentLoaded", () => {
     initializeEmailJS();
     initializeTheme();
-    initializeChat();
     initializeEmailForm();
     initializeSmoothScroll();
     initializeScrollAnimations();
@@ -121,72 +120,13 @@ function initializeTheme() {
 }
 
 /* =========================================================
-   5. CHAT MODAL
-========================================================= */
-
-function initializeChat() {
-    const modal = document.getElementById("chatPopup");
-    const chatButton = document.querySelector(".chat-btn");
-
-    if (!modal) return;
-
-    // The button already has onclick="toggleChat()" in the HTML.
-    // This listener adds keyboard support without toggling twice.
-    chatButton?.addEventListener("keydown", (event) => {
-        if (
-            (event.key === "Enter" || event.key === " ") &&
-            event.target !== chatButton
-        ) {
-            event.preventDefault();
-            toggleChat();
-        }
-    });
-
-    document.addEventListener("keydown", (event) => {
-        if (
-            event.key === "Escape" &&
-            modal.classList.contains("show-chat")
-        ) {
-            closeChat();
-        }
-    });
-
-    document.addEventListener("click", (event) => {
-        if (!modal.classList.contains("show-chat")) return;
-
-        const clickedInsideModal = modal.contains(event.target);
-        const clickedChatButton =
-            chatButton && chatButton.contains(event.target);
-
-        if (!clickedInsideModal && !clickedChatButton) {
-            closeChat();
-        }
-    });
-}
-
-function toggleChat() {
-    const modal = document.getElementById("chatPopup");
-
-    if (!modal) return;
-
-    modal.classList.toggle("show-chat");
-}
-
-function closeChat() {
-    document
-        .getElementById("chatPopup")
-        ?.classList.remove("show-chat");
-}
-
-/* =========================================================
-   6. SUCCESS / ERROR POPUP
+   5. SUCCESS / ERROR POPUP
 ========================================================= */
 
 function showPopup(message, isSuccess = true) {
     const popup = document.getElementById("submissionPopup");
 
     if (!popup) {
-        // Keep feedback visible even if the confirmation popup is absent.
         window.alert(message);
         return;
     }
@@ -205,11 +145,9 @@ function showPopup(message, isSuccess = true) {
 
     clearTimeout(popupTimer);
 
-    // Keep error messages visible until the visitor closes them.
     if (isSuccess) {
         popupTimer = setTimeout(() => {
             popup.classList.remove("popup-show");
-            closeChat();
         }, Portfolio.popupDuration);
     }
 }
@@ -224,7 +162,7 @@ function closePopup() {
 }
 
 /* =========================================================
-   7. EMAILJS CONTACT FORM
+   6. EMAILJS CONTACT FORM
 ========================================================= */
 
 function initializeEmailForm() {
@@ -298,7 +236,7 @@ function initializeEmailForm() {
 }
 
 /* =========================================================
-   8. SMOOTH SCROLL NAVIGATION
+   7. SMOOTH SCROLL NAVIGATION
 ========================================================= */
 
 function initializeSmoothScroll() {
@@ -328,7 +266,7 @@ function initializeSmoothScroll() {
 }
 
 /* =========================================================
-   9. SCROLL REVEAL ANIMATIONS
+   8. SCROLL REVEAL ANIMATIONS
 ========================================================= */
 
 function initializeScrollAnimations() {
@@ -366,7 +304,7 @@ function initializeScrollAnimations() {
 }
 
 /* =========================================================
-   10. CERTIFICATE FILTERING AND SEARCH
+   9. CERTIFICATE FILTERING AND SEARCH
 ========================================================= */
 
 function initializeCertificateFilters() {
@@ -448,7 +386,7 @@ function initializeCertificateFilters() {
 }
 
 /* =========================================================
-   11. BACK TO TOP BUTTON
+   10. BACK TO TOP BUTTON
 ========================================================= */
 
 function initializeBackToTop() {
@@ -483,7 +421,7 @@ function initializeBackToTop() {
 }
 
 /* =========================================================
-   12. NAVIGATION SCROLL EFFECT
+   11. NAVIGATION SCROLL EFFECT
 ========================================================= */
 
 function initializeNavigation() {
