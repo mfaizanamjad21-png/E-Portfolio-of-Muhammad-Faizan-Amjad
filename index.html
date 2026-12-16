@@ -2,46 +2,30 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
-    <meta
-        http-equiv="X-UA-Compatible"
-        content="IE=edge">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0">
+    <!-- SEO -->
+    <meta name="description" content="Muhammad Faizan Amjad is a Frontend Software Engineer specializing in React, Next.js, JavaScript, TypeScript, and responsive web application development.">
 
-    <meta
-        name="description"
-        content="Muhammad Faizan Amjad - Frontend Software Engineer Portfolio">
+    <meta name="keywords" content="Muhammad Faizan Amjad, Frontend Developer, Frontend Software Engineer, React Developer, Next.js Developer, JavaScript, TypeScript, Web Developer">
 
-    <title>
-        Muhammad Faizan Amjad | Frontend Software Engineer
-    </title>
+    <meta name="author" content="Muhammad Faizan Amjad">
+    <meta name="theme-color" content="#ffffff">
 
+    <title>Muhammad Faizan Amjad | Frontend Software Engineer</title>
 
-    <!-- =========================
-         STYLES
-    ========================== -->
-
-    <link
-        rel="stylesheet"
-        href="./styles.css">
-
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="./styles.css">
 
     <!-- Font Awesome -->
-
     <link
         rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-
-    <!-- Google Font -->
-
-    <link
-        rel="preconnect"
-        href="https://fonts.googleapis.com">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
 
     <link
         rel="preconnect"
@@ -52,138 +36,101 @@
         href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
         rel="stylesheet">
 
-
-    <!-- Main Script -->
-
-    <script
-        src="./script.js"
-        defer>
-    </script>
-
-
     <!-- EmailJS -->
-
-    <script
-        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
-    </script>
-
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 
     <script>
-
-        (function () {
-
-            emailjs.init({
-                publicKey: "KMKbGh1Uo8nK62Hki",
-            });
-
-        })();
-
+        window.addEventListener("DOMContentLoaded", function () {
+            if (window.emailjs) {
+                emailjs.init({
+                    publicKey: "KMKbGh1Uo8nK62Hki"
+                });
+            }
+        });
     </script>
 
+    <!-- Main JavaScript -->
+    <script src="./script.js" defer></script>
 </head>
-
 
 <body>
 
-    <a class="skip-link" href="#about-me">Skip to content</a>
+    <!-- SKIP NAVIGATION -->
+    <a class="skip-link" href="#about-me">
+        Skip to content
+    </a>
 
 
-    <!-- ==================================================
+    <!-- =========================================
          NAVIGATION
-    =================================================== -->
+    ========================================== -->
 
     <header id="landing-page">
 
         <nav aria-label="Main navigation">
 
             <figure>
-
-                <img
-                    id="perosoal-logo"
-                    src="./assets/logo.jpeg"
-                    alt="Muhammad Faizan Amjad Logo">
-
+                <a href="#landing-page" aria-label="Back to homepage">
+                    <img
+                        id="perosoal-logo"
+                        src="./assets/logo.jpeg"
+                        alt="Muhammad Faizan Amjad logo">
+                </a>
             </figure>
-
 
             <div class="nav__right">
 
                 <ul class="nav__link--list">
 
                     <li>
-
-                        <a
-                            href="#about-me"
-                            class="nav__link--anchor">
-
+                        <a href="#about-me" class="nav__link--anchor">
                             About
-
                         </a>
-
                     </li>
 
-
                     <li>
-
-                        <a
-                            href="#languages"
-                            class="nav__link--anchor">
-
+                        <a href="#languages" class="nav__link--anchor">
                             Skills
-
                         </a>
-
                     </li>
 
-                    <li><a href="#experience" class="nav__link--anchor">Experience</a></li>
-                    <li><a href="#education" class="nav__link--anchor">Education</a></li>
-
+                    <li>
+                        <a href="#experience" class="nav__link--anchor">
+                            Experience
+                        </a>
+                    </li>
 
                     <li>
+                        <a href="#education" class="nav__link--anchor">
+                            Education
+                        </a>
+                    </li>
 
-                        <a
-                            href="#projects"
-                            class="nav__link--anchor">
-
+                    <li>
+                        <a href="#projects" class="nav__link--anchor">
                             Projects
-
                         </a>
-
                     </li>
 
-
                     <li>
-
-                        <a
-                            href="#certificates"
-                            class="nav__link--anchor">
-
+                        <a href="#certificates" class="nav__link--anchor">
                             Certifications
-
                         </a>
-
                     </li>
 
-
                     <li>
-
-                        <a
-                            href="#contact"
-                            class="nav__link--anchor">
-
+                        <a href="#contact" class="nav__link--anchor">
                             Contact
-
                         </a>
-
                     </li>
 
                 </ul>
 
-
                 <button
                     class="theme-toggle"
                     type="button"
-                    aria-label="Toggle Dark Mode">
+                    aria-label="Toggle dark mode"
+                    title="Toggle dark mode">
 
                     <i class="fa-solid fa-circle-half-stroke"></i>
 
@@ -196,76 +143,1352 @@
     </header>
 
 
+    <main>
 
-    <!-- ==================================================
-         HERO / PROFESSIONAL INTRODUCTION
-    =================================================== -->
+        <!-- =========================================
+             HERO / ABOUT
+        ========================================== -->
 
-    <section id="about-me">
+        <section id="about-me">
 
-        <div class="flex">
+            <div class="flex">
 
-            <div class="about-me__info row">
+                <div class="about-me__info row">
 
-                <div class="about-me__info--container">
+                    <div class="about-me__info--container">
 
+                        <figure class="about-me__picture--mask">
 
-                    <!-- Profile -->
+                            <img
+                                src="./assets/f1.jpeg"
+                                class="about-me__picture"
+                                alt="Portrait of Muhammad Faizan Amjad">
 
-                    <figure class="about-me__picture--mask">
-
-                        <img
-                            src="./assets/f1.jpeg"
-                            class="about-me__picture"
-                            alt="Muhammad Faizan Amjad">
-
-                    </figure>
+                        </figure>
 
 
-                    <!-- Professional Title -->
+                        <h1 class="about-me__info--title">
+                            Muhammad Faizan Amjad
+                        </h1>
 
-                    <h1 class="about-me__info--title">
 
-                        Muhammad Faizan Amjad
+                        <h2>
+                            <span class="text--purple">
+                                Frontend Software Engineer
+                            </span>
+                        </h2>
 
+
+                        <p class="about-me__info--para">
+                            Frontend-focused software developer building
+                            responsive, accessible, and user-friendly
+                            web applications.
+
+                            I work with JavaScript, React, Next.js,
+                            TypeScript, and modern CSS to transform ideas
+                            into functional digital experiences.
+
+                            My development approach emphasizes reusable
+                            components, maintainable code, thoughtful
+                            interface design, and practical problem-solving.
+                        </p>
+
+
+                        <div class="about-me__links">
+
+                            <a
+                                href="#projects"
+                                class="project__btn">
+                                View My Work
+                            </a>
+
+                            <a
+                                href="./assets/resume.docx.pdf"
+                                download
+                                class="project__btn project__btn--secondary">
+                                <i class="fa-solid fa-download"></i>
+                                Download Resume
+                            </a>
+
+                        </div>
+
+
+                        <div class="about-me__links">
+
+                            <a
+                                href="https://github.com/mfaizanamjad21-png"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="about-me__link"
+                                aria-label="GitHub">
+
+                                <img
+                                    src="./assets/github.png"
+                                    width="40"
+                                    alt="GitHub">
+
+                            </a>
+
+
+                            <a
+                                href="https://www.linkedin.com/in/muhammad-faizan-amjad-023a38280/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="about-me__link"
+                                aria-label="LinkedIn">
+
+                                <img
+                                    src="./assets/linkdin.png"
+                                    width="40"
+                                    alt="LinkedIn">
+
+                            </a>
+
+
+                            <a
+                                href="mailto:Mfaizanamjad21@gmail.com"
+                                class="about-me__link"
+                                aria-label="Email">
+
+                                <img
+                                    src="./assets/gmail.png"
+                                    width="40"
+                                    alt="Email">
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             PROFESSIONAL PROFILE
+        ========================================== -->
+
+        <section id="frontend-role">
+
+            <div class="container">
+
+                <div class="row">
+
+                    <h1 class="section__title">
+                        Professional
+                        <span class="text--purple">Profile</span>
                     </h1>
 
 
-                    <h2>
+                    <p class="frontend__description">
+                        I'm focused on frontend software engineering
+                        and developing digital products that combine
+                        thoughtful design with reliable functionality.
 
-                        <span class="text--purple">
+                        I enjoy turning requirements into practical
+                        applications, building reusable interface
+                        components, and improving the overall user
+                        experience.
 
-                            Frontend Software Engineer
-
-                        </span>
-
-                    </h2>
-
-
-                    <!-- Professional Summary -->
-
-                    <p class="about-me__info--para">
-
-                        Frontend-focused developer building responsive,
-                        accessible, and user-friendly web experiences.
-                        I work with JavaScript, React, Next.js, and
-                        modern CSS to turn ideas into clean interfaces.
-                        I value reusable components, maintainable code,
-                        thoughtful UI details, and continuous learning.
-
+                        Through professional development training,
+                        independent projects, and hands-on experience,
+                        I continue expanding my knowledge of modern
+                        frontend technologies.
                     </p>
 
 
-                    <!-- Professional CTA -->
+                    <div class="frontend__highlights">
+
+
+                        <article class="highlight">
+
+                            <i class="fa-solid fa-code fa-3x"></i>
+
+                            <h3>Clean Development</h3>
+
+                            <p>
+                                Writing structured, reusable, and
+                                maintainable frontend code.
+                            </p>
+
+                        </article>
+
+
+                        <article class="highlight">
+
+                            <i class="fa-solid fa-laptop-code fa-3x"></i>
+
+                            <h3>Responsive Development</h3>
+
+                            <p>
+                                Creating interfaces that adapt to
+                                desktop, tablet, and mobile screens.
+                            </p>
+
+                        </article>
+
+
+                        <article class="highlight">
+
+                            <i class="fa-solid fa-lightbulb fa-3x"></i>
+
+                            <h3>Problem Solving</h3>
+
+                            <p>
+                                Transforming application requirements
+                                into practical technical solutions.
+                            </p>
+
+                        </article>
+
+
+                        <article class="highlight">
+
+                            <i class="fa-solid fa-rocket fa-3x"></i>
+
+                            <h3>User Experience</h3>
+
+                            <p>
+                                Building intuitive interfaces with
+                                attention to usability and performance.
+                            </p>
+
+                        </article>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             PROFESSIONAL EXPERIENCE
+        ========================================== -->
+
+        <section id="experience" class="experience-section">
+
+            <div class="container">
+
+                <div class="row">
+
+                    <div class="section-heading-block">
+
+                        <span class="section-eyebrow">
+                            CAREER JOURNEY
+                        </span>
+
+                        <h1 class="section__title">
+                            Professional
+                            <span class="text--purple">Experience</span>
+                        </h1>
+
+                        <p class="section-intro">
+                            My professional experience across frontend
+                            development and customer-facing roles,
+                            demonstrating technical growth,
+                            communication, and problem-solving.
+                        </p>
+
+                    </div>
+
+
+                    <div class="timeline-list">
+
+
+                        <!-- SKINSTRIC AI -->
+
+                        <article class="timeline-card">
+
+                            <div class="timeline-mark timeline-mark--skinstric">
+                                S
+                            </div>
+
+                            <div class="timeline-content">
+
+                                <div class="timeline-topline">
+
+                                    <div>
+
+                                        <h2>Frontend Developer</h2>
+
+                                        <p class="timeline-company">
+                                            Skinstric AI
+                                        </p>
+
+                                    </div>
+
+                                    <span class="timeline-tag">
+                                        Development
+                                    </span>
+
+                                </div>
+
+
+                                <p class="timeline-meta">
+                                    October 2026 · Remote
+                                </p>
+
+
+                                <ul class="timeline-details">
+
+                                    <li>
+                                        Developed frontend interfaces
+                                        for an AI-powered skincare
+                                        application using React,
+                                        Next.js, TypeScript, and
+                                        Tailwind CSS.
+                                    </li>
+
+                                    <li>
+                                        Implemented reusable components
+                                        and responsive user-facing
+                                        application flows.
+                                    </li>
+
+                                    <li>
+                                        Applied modern frontend
+                                        development practices while
+                                        collaborating through Git
+                                        and GitHub.
+                                    </li>
+
+                                </ul>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- ADVANCE AUTO PARTS -->
+
+                        <article class="timeline-card">
+
+                            <div class="timeline-mark timeline-mark--advance">
+                                A
+                            </div>
+
+                            <div class="timeline-content">
+
+                                <div class="timeline-topline">
+
+                                    <div>
+
+                                        <h2>Cashier</h2>
+
+                                        <p class="timeline-company">
+                                            Advance Auto Parts
+                                            <span class="timeline-employment">
+                                                · Part-time
+                                            </span>
+                                        </p>
+
+                                    </div>
+
+                                    <span class="timeline-tag">
+                                        Retail
+                                    </span>
+
+                                </div>
+
+
+                                <p class="timeline-meta">
+                                    August 2026 – Present
+                                </p>
+
+                                <p class="timeline-meta">
+                                    Raleigh, North Carolina · On-site
+                                </p>
+
+
+                                <ul class="timeline-details">
+
+                                    <li>
+                                        Assist customers with automotive
+                                        product questions and purchasing
+                                        decisions.
+                                    </li>
+
+                                    <li>
+                                        Support checkout operations,
+                                        customer service, and daily
+                                        store activities.
+                                    </li>
+
+                                </ul>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- DOLLAR TREE -->
+
+                        <article class="timeline-card">
+
+                            <div class="timeline-mark timeline-mark--dollar">
+                                D
+                            </div>
+
+                            <div class="timeline-content">
+
+                                <div class="timeline-topline">
+
+                                    <div>
+
+                                        <h2>Cashier</h2>
+
+                                        <p class="timeline-company">
+                                            Dollar Tree
+                                            <span class="timeline-employment">
+                                                · Part-time
+                                            </span>
+                                        </p>
+
+                                    </div>
+
+                                    <span class="timeline-tag">
+                                        Retail
+                                    </span>
+
+                                </div>
+
+
+                                <p class="timeline-meta">
+                                    December 2025 – August 2026
+                                </p>
+
+                                <p class="timeline-meta">
+                                    Raleigh, North Carolina · On-site
+                                </p>
+
+
+                                <ul class="timeline-details">
+
+                                    <li>
+                                        Assisted customers with
+                                        transactions and maintained
+                                        an organized shopping experience.
+                                    </li>
+
+                                    <li>
+                                        Supported daily store operations
+                                        and developed communication
+                                        and customer service skills.
+                                    </li>
+
+                                </ul>
+
+                            </div>
+
+                        </article>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             EDUCATION
+        ========================================== -->
+
+        <section id="education" class="education-section">
+
+            <div class="container">
+
+                <div class="row">
+
+                    <div class="section-heading-block">
+
+                        <span class="section-eyebrow">
+                            LEARNING & DEVELOPMENT
+                        </span>
+
+                        <h1 class="section__title">
+                            Education
+                            <span class="text--purple">& Training</span>
+                        </h1>
+
+                        <p class="section-intro">
+                            My academic background and continued
+                            development in software engineering
+                            and technology.
+                        </p>
+
+                    </div>
+
+
+                    <div class="education-list">
+
+
+                        <!-- FRONTEND SIMPLIFIED -->
+
+                        <article class="education-card">
+
+                            <div class="education-icon education-icon--fes">
+                                <i class="fa-solid fa-code"></i>
+                            </div>
+
+                            <div class="education-content">
+
+                                <div class="education-title-row">
+
+                                    <div>
+
+                                        <h2>Frontend Simplified</h2>
+
+                                        <p class="education-degree">
+                                            Frontend Development Program
+                                        </p>
+
+                                    </div>
+
+                                    <span class="education-status">
+                                        Completed
+                                    </span>
+
+                                </div>
+
+                                <p class="timeline-meta">
+                                    May 2026 – October 2026
+                                </p>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- WAKE TECH -->
+
+                        <article class="education-card">
+
+                            <div class="education-icon education-icon--wake">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+
+                            <div class="education-content">
+
+                                <div class="education-title-row">
+
+                                    <div>
+
+                                        <h2>
+                                            Wake Technical Community College
+                                        </h2>
+
+                                        <p class="education-degree">
+                                            Associate Degree Studies
+                                            · Field of Study: Software Engineering
+                                        </p>
+
+                                    </div>
+
+                                    <span class="education-status education-status--current">
+                                        In Progress
+                                    </span>
+
+                                </div>
+
+                                <p class="timeline-meta">
+                                    August 2026 – Present
+                                </p>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- NCCA -->
+
+                        <article class="education-card">
+
+                            <div class="education-icon education-icon--ncca">
+                                <i class="fa-solid fa-school"></i>
+                            </div>
+
+                            <div class="education-content">
+
+                                <div class="education-title-row">
+
+                                    <div>
+
+                                        <h2>NCCA</h2>
+
+                                        <p class="education-degree">
+                                            High School Diploma
+                                        </p>
+
+                                    </div>
+
+                                    <span class="education-status">
+                                        Completed
+                                    </span>
+
+                                </div>
+
+                                <p class="timeline-meta">
+                                    August 2022 – May 2026
+                                </p>
+
+                            </div>
+
+                        </article>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             TECHNICAL SKILLS
+        ========================================== -->
+
+        <section id="languages">
+
+            <div class="container">
+
+                <div class="row">
+
+                    <div class="section-heading-block">
+
+                        <span class="section-eyebrow">
+                            TECHNOLOGY STACK
+                        </span>
+
+                        <h1 class="section__title">
+                            Technical
+                            <span class="text--purple">Skills</span>
+                        </h1>
+
+                        <p class="section-intro">
+                            Technologies and tools I use to build
+                            modern web applications and develop
+                            responsive frontend experiences.
+                        </p>
+
+                    </div>
+
+
+                    <div class="language__list">
+
+
+                        <div class="language">
+                            <i class="fab fa-html5 fa-4x"></i>
+                            <p>HTML5</p>
+                        </div>
+
+
+                        <div class="language">
+                            <i class="fab fa-css3-alt fa-4x"></i>
+                            <p>CSS3</p>
+                        </div>
+
+
+                        <div class="language">
+                            <i class="fab fa-js fa-4x"></i>
+                            <p>JavaScript</p>
+                        </div>
+
+
+                        <div class="language">
+                            <i class="fab fa-react fa-4x"></i>
+                            <p>React</p>
+                        </div>
+
+
+                        <div class="language">
+                            <i class="fa-solid fa-layer-group fa-4x"></i>
+                            <p>Next.js</p>
+                        </div>
+
+
+                        <div class="language">
+                            <i class="fa-solid fa-code fa-4x"></i>
+                            <p>TypeScript</p>
+                        </div>
+
+
+                        <div class="language">
+                            <i class="fa-solid fa-wind fa-4x"></i>
+                            <p>Tailwind CSS</p>
+                        </div>
+
+
+                        <div class="language">
+                            <i class="fab fa-bootstrap fa-4x"></i>
+                            <p>Bootstrap</p>
+                        </div>
+
+
+                        <div class="language">
+                            <i class="fab fa-git-alt fa-4x"></i>
+                            <p>Git</p>
+                        </div>
+
+
+                        <div class="language">
+                            <i class="fab fa-github fa-4x"></i>
+                            <p>GitHub</p>
+                        </div>
+
+
+                        <div class="language">
+                            <i class="fab fa-python fa-4x"></i>
+                            <p>Python</p>
+                        </div>
+
+
+                        <div class="language">
+                            <i class="fab fa-java fa-4x"></i>
+                            <p>Java</p>
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             FEATURED PROJECTS
+        ========================================== -->
+
+        <section id="projects">
+
+            <div class="container">
+
+                <div class="row">
+
+                    <div class="section-heading-block">
+
+                        <span class="section-eyebrow">
+                            SELECTED WORK
+                        </span>
+
+                        <h1 class="section__title">
+                            Featured
+                            <span class="text--purple">Projects</span>
+                        </h1>
+
+                        <p class="section-intro">
+                            A selection of web applications and
+                            frontend projects demonstrating my
+                            experience with modern JavaScript
+                            frameworks, responsive interfaces,
+                            and application development.
+                        </p>
+
+                    </div>
+
+
+                    <div class="project__list">
+
+
+                        <!-- SUMMARIST -->
+
+                        <article class="project">
+
+                            <div class="project__info">
+
+                                <span class="project__type">
+                                    WEB APPLICATION
+                                </span>
+
+                                <h2 class="project__title">
+                                    Summarist
+                                </h2>
+
+                                <p class="project__description">
+                                    Summarist is a book-summary platform
+                                    designed to help readers discover
+                                    books and explore concise summaries
+                                    of important ideas.
+
+                                    Developed through the Frontend
+                                    Simplified Software Engineering
+                                    program, this project provided
+                                    practical experience creating a
+                                    multi-page application, developing
+                                    reusable React components, and
+                                    building responsive interfaces.
+                                </p>
+
+                                <div class="project__technologies">
+                                    <span>Next.js</span>
+                                    <span>React</span>
+                                    <span>JavaScript</span>
+                                    <span>Tailwind CSS</span>
+                                    <span>Responsive Design</span>
+                                </div>
+
+                                <div class="project__links">
+
+                                    <a
+                                        href="https://faizan-intership-1.vercel.app/"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="project__btn">
+                                        Live Demo
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- SKINSTRIC AI -->
+
+                        <article class="project">
+
+                            <div class="project__info">
+
+                                <span class="project__type">
+                                    AI-POWERED WEB APPLICATION
+                                </span>
+
+                                <h2 class="project__title">
+                                    Skinstric AI
+                                </h2>
+
+                                <p class="project__description">
+                                    Skinstric AI is an AI-powered skincare
+                                    application designed around an
+                                    interactive user experience and
+                                    modern digital interface.
+
+                                    I contributed to the frontend
+                                    implementation by developing
+                                    reusable React components,
+                                    responsive page layouts, and
+                                    user-facing application flows.
+                                    The project demonstrates modern
+                                    frontend architecture and
+                                    interface development.
+                                </p>
+
+                                <div class="project__technologies">
+                                    <span>Next.js</span>
+                                    <span>React</span>
+                                    <span>TypeScript</span>
+                                    <span>Tailwind CSS</span>
+                                    <span>Git & GitHub</span>
+                                </div>
+
+                                <div class="project__links">
+
+                                    <a
+                                        href="https://skinstric-project-ij81761d9-softwere-project.vercel.app/"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="project__btn">
+                                        Live Demo
+                                    </a>
+
+                                    <a
+                                        href="https://github.com/mfaizanamjad21-png/Skincare-Project-"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="project__btn project__btn--secondary">
+                                        GitHub
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- CARHUB -->
+
+                        <article class="project">
+
+                            <div class="project__info">
+
+                                <span class="project__type">
+                                    AUTOMOTIVE WEB APPLICATION
+                                </span>
+
+                                <h2 class="project__title">
+                                    CarHub
+                                </h2>
+
+                                <p class="project__description">
+                                    CarHub is an automotive discovery
+                                    platform that brings vehicle
+                                    exploration and useful car-related
+                                    tools together in one application.
+
+                                    I implemented interactive vehicle
+                                    browsing, garage management features,
+                                    comparison interfaces, customer
+                                    reviews, and a fuel-cost calculator.
+
+                                    The project demonstrates frontend
+                                    API integration and interactive
+                                    application functionality.
+                                </p>
+
+                                <div class="project__technologies">
+                                    <span>React</span>
+                                    <span>JavaScript</span>
+                                    <span>REST APIs</span>
+                                    <span>CSS3</span>
+                                    <span>GitHub</span>
+                                </div>
+
+                                <div class="project__links">
+
+                                    <a
+                                        href="https://mfaizanamjad21-png.github.io/Car-Project/"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="project__btn">
+                                        Live Demo
+                                    </a>
+
+                                    <a
+                                        href="https://github.com/mfaizanamjad21-png/Car-Project"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="project__btn project__btn--secondary">
+                                        GitHub
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- NFT MARKETPLACE -->
+
+                        <article class="project">
+
+                            <div class="project__info">
+
+                                <span class="project__type">
+                                    MARKETPLACE WEB APPLICATION
+                                </span>
+
+                                <h2 class="project__title">
+                                    NFT Marketplace
+                                </h2>
+
+                                <p class="project__description">
+                                    This NFT marketplace interface
+                                    provides a digital collectibles
+                                    browsing experience with multiple
+                                    pages and organized navigation.
+
+                                    I developed the frontend interface,
+                                    implemented reusable UI components,
+                                    structured page layouts, and added
+                                    interactive navigation and
+                                    animations to create a consistent
+                                    browsing experience.
+                                </p>
+
+                                <div class="project__technologies">
+                                    <span>React</span>
+                                    <span>JavaScript</span>
+                                    <span>HTML5</span>
+                                    <span>CSS3</span>
+                                    <span>AOS Animations</span>
+                                </div>
+
+                                <div class="project__links">
+
+                                    <a
+                                        href="https://faizan-internship.vercel.app/"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="project__btn">
+                                        Live Demo
+                                    </a>
+
+                                    <a
+                                        href="https://github.com/mfaizanamjad21-png/Faizan-Internship"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="project__btn project__btn--secondary">
+                                        GitHub
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             CERTIFICATIONS
+        ========================================== -->
+
+        <section id="certificates">
+
+            <div class="container">
+
+                <div class="row">
+
+                    <div class="section-heading-block">
+
+                        <span class="section-eyebrow">
+                            CREDENTIALS & ACHIEVEMENTS
+                        </span>
+
+                        <h1 class="section__title">
+                            Professional
+                            <span class="text--purple">Certifications</span>
+                        </h1>
+
+                        <p class="section-intro">
+                            Professional training and certifications
+                            demonstrating my continued learning
+                            across software development, programming,
+                            and data analytics.
+                        </p>
+
+                    </div>
+
+
+                    <!-- FEATURED CERTIFICATIONS -->
+
+                    <div class="certificate__list">
+
+
+                        <!-- IBM -->
+
+                        <article class="certificate certificate--ibm-data-analyst">
+
+                            <h3>
+                                IBM Data Analyst Professional Certificate
+                            </h3>
+
+                            <p>
+                                IBM · Data Analytics<br>
+                                March 2026 – May 2026<br>
+                                94% Grade · 11 Courses Completed
+                            </p>
+
+                            <a
+                                href="https://images.openai.com/static-rsc-4/ild1w5DgSFqG47_W0NmEK5_8YaAgTOJyYfAwIc0O_yyEEFt90y1RFf8n5xoCDpURc3sbI8fLLAAE9Bz9z89dnZK22rbhRZ9ajb0P_XZfYC9mnzZVKvCZ6BFQcKblZ3SrykYa4FXVZzr8sswlq5XkizA2hPwsz6He3eE92mZp55o?purpose=inline"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="certificate__btn">
+                                View Credential Badge
+                            </a>
+
+                        </article>
+
+
+                        <!-- FES -->
+
+                        <article class="certificate">
+
+                            <h3>
+                                FES Institute Software Engineering Internship
+                            </h3>
+
+                            <p>
+                                Certificate of Graduation<br>
+                                Frontend Software Engineering Training
+                            </p>
+
+                            <a
+                                href="./assets/FES Institute Certificate of Graduation.pdf"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="certificate__btn">
+                                View Certificate
+                            </a>
+
+                        </article>
+
+
+                    </div>
+
+
+                    <!-- ADDITIONAL CERTIFICATIONS -->
+
+                    <details class="certificates-more">
+
+                        <summary class="project__btn project__btn--secondary">
+
+                            View All Certifications
+
+                            <i class="fa-solid fa-chevron-down"></i>
+
+                        </summary>
+
+
+                        <div class="certificate__list">
+
+
+                            <article class="certificate">
+
+                                <h3>Python Project for Data Science</h3>
+
+                                <p>Coursera · IBM</p>
+
+                                <a
+                                    href="./assets/Coursera 04APGLIZ36GL.pdf"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="certificate__btn">
+                                    View Certificate
+                                </a>
+
+                            </article>
+
+
+                            <article class="certificate">
+
+                                <h3>Excel Basics for Data Analysis</h3>
+
+                                <p>Coursera · IBM</p>
+
+                                <a
+                                    href="./assets/Coursera 7SZMPJLAG4B4.pdf"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="certificate__btn">
+                                    View Certificate
+                                </a>
+
+                            </article>
+
+
+                            <article class="certificate">
+
+                                <h3>Introduction to Data Analytics</h3>
+
+                                <p>Coursera · IBM</p>
+
+                                <a
+                                    href="./assets/Coursera 7YSPNEHOFDM5.pdf"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="certificate__btn">
+                                    View Certificate
+                                </a>
+
+                            </article>
+
+
+                            <article class="certificate">
+
+                                <h3>Data Visualization with Python</h3>
+
+                                <p>Coursera · IBM</p>
+
+                                <a
+                                    href="./assets/Coursera 8OYN12XLUZIL.pdf"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="certificate__btn">
+                                    View Certificate
+                                </a>
+
+                            </article>
+
+
+                            <article class="certificate">
+
+                                <h3>
+                                    Databases and SQL for Data Science with Python
+                                </h3>
+
+                                <p>Coursera · IBM</p>
+
+                                <a
+                                    href="./assets/Coursera 20X80HL8LESU.pdf"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="certificate__btn">
+                                    View Certificate
+                                </a>
+
+                            </article>
+
+
+                            <article class="certificate">
+
+                                <h3>
+                                    Generative AI: Enhance Your Data Analytics Career
+                                </h3>
+
+                                <p>Coursera · IBM</p>
+
+                                <a
+                                    href="./assets/Coursera 71OQ06CPH53T.pdf"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="certificate__btn">
+                                    View Certificate
+                                </a>
+
+                            </article>
+
+
+                            <article class="certificate">
+
+                                <h3>IBM Data Analyst Capstone Project</h3>
+
+                                <p>Coursera · IBM</p>
+
+                                <a
+                                    href="./assets/Coursera M1VO1HB73UFJ.pdf"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="certificate__btn">
+                                    View Certificate
+                                </a>
+
+                            </article>
+
+
+                            <article class="certificate">
+
+                                <h3>
+                                    Python for Data Science, AI & Development
+                                </h3>
+
+                                <p>Coursera · IBM</p>
+
+                                <a
+                                    href="./assets/Coursera OVSGVDWE4978.pdf"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="certificate__btn">
+                                    View Certificate
+                                </a>
+
+                            </article>
+
+
+                            <article class="certificate">
+
+                                <h3>Data Analysis with Python</h3>
+
+                                <p>Coursera · IBM</p>
+
+                                <a
+                                    href="./assets/Coursera QYK1AI9696FZ.pdf"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="certificate__btn">
+                                    View Certificate
+                                </a>
+
+                            </article>
+
+
+                            <article class="certificate">
+
+                                <h3>
+                                    Data Visualization and Dashboards
+                                    with Excel and Cognos
+                                </h3>
+
+                                <p>Coursera · IBM</p>
+
+                                <a
+                                    href="./assets/Coursera U2D18RZZT3ZW.pdf"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="certificate__btn">
+                                    View Certificate
+                                </a>
+
+                            </article>
+
+
+                        </div>
+
+                    </details>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             CONTACT
+        ========================================== -->
+
+        <section id="contact">
+
+            <div class="container">
+
+                <div class="row">
+
+                    <span class="section-eyebrow">
+                        GET IN TOUCH
+                    </span>
+
+                    <h1 class="section__title">
+                        Let's Build
+                        <span class="text--purple">Something Great</span>
+                    </h1>
+
+
+                    <p class="frontend__description">
+                        I'm interested in frontend development,
+                        junior software engineering opportunities,
+                        and projects where I can contribute to
+                        building useful digital products.
+
+                        If you're hiring, collaborating on a project,
+                        or interested in discussing an opportunity,
+                        I'd be happy to connect.
+                    </p>
+
 
                     <div class="about-me__links">
 
-
                         <a
-                            href="#projects"
+                            href="mailto:Mfaizanamjad21@gmail.com"
                             class="project__btn">
 
-                            View My Work
+                            <i class="fa-solid fa-envelope"></i>
+                            Contact Me
 
                         </a>
 
@@ -275,1371 +1498,58 @@
                             download
                             class="project__btn project__btn--secondary">
 
+                            <i class="fa-solid fa-file-pdf"></i>
                             Download Resume
 
                         </a>
 
                     </div>
 
-
-                    <!-- Social Links -->
-
-                    <div class="about-me__links">
-
-
-                        <a
-                            href="https://github.com/mfaizanamjad21-png"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="about-me__link"
-                            aria-label="GitHub">
-
-                            <img
-                                src="./assets/github.png"
-                                width="40"
-                                alt="GitHub">
-
-                        </a>
-
-
-                        <a
-                            href="https://www.linkedin.com/in/muhammad-faizan-amjad-023a38280"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="about-me__link"
-                            aria-label="LinkedIn">
-
-                            <img
-                                src="./assets/linkdin.png"
-                                width="40"
-                                alt="LinkedIn">
-
-                        </a>
-
-
-                        <a
-                            href="mailto:Mfaizanamjad21@gmail.com"
-                            class="about-me__link"
-                            aria-label="Email">
-
-                            <img
-                                src="./assets/gmail.png"
-                                width="40"
-                                alt="Email">
-
-                        </a>
-
-                    </div>
-
                 </div>
 
             </div>
 
-        </div>
+        </section>
 
-    </section>
+    </main>
 
 
-
-    <!-- ==================================================
-         PROFESSIONAL PROFILE
-    =================================================== -->
-
-    <section id="frontend-role">
-
-        <div class="container">
-
-            <div class="row">
-
-
-                <h1 class="section__title">
-
-                    Professional
-                    <span class="text--purple">
-                        Profile
-                    </span>
-
-                </h1>
-
-
-                <p class="frontend__description">
-
-                    I'm focused on frontend software engineering
-                    and creating digital products that combine
-                    clean design with reliable functionality.
-
-                    My approach is centered around writing
-                    maintainable code, developing responsive
-                    interfaces, and continuously improving my
-                    technical skills through real-world projects.
-
-                </p>
-
-
-                <div class="frontend__highlights">
-
-
-                    <!-- Clean UI -->
-
-                    <div class="highlight">
-
-                        <i class="fa-solid fa-code fa-3x"></i>
-
-
-                        <h3>
-
-                            Clean Development
-
-                        </h3>
-
-
-                        <p>
-
-                            Writing structured, maintainable,
-                            and readable frontend code.
-
-                        </p>
-
-                    </div>
-
-
-
-                    <!-- Responsive -->
-
-                    <div class="highlight">
-
-                        <i class="fa-solid fa-laptop-code fa-3x"></i>
-
-
-                        <h3>
-
-                            Responsive Design
-
-                        </h3>
-
-
-                        <p>
-
-                            Building interfaces that work
-                            across desktop, tablet, and mobile.
-
-                        </p>
-
-                    </div>
-
-
-
-                    <!-- Problem Solving -->
-
-                    <div class="highlight">
-
-                        <i class="fa-solid fa-lightbulb fa-3x"></i>
-
-
-                        <h3>
-
-                            Problem Solving
-
-                        </h3>
-
-
-                        <p>
-
-                            Turning real-world requirements
-                            into practical technical solutions.
-
-                        </p>
-
-                    </div>
-
-
-
-                    <!-- Performance -->
-
-                    <div class="highlight">
-
-                        <i class="fa-solid fa-rocket fa-3x"></i>
-
-
-                        <h3>
-
-                            Performance Focus
-
-                        </h3>
-
-
-                        <p>
-
-                            Creating fast, efficient, and
-                            user-friendly web experiences.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-
-    
-    <!-- ==================================================
-         PROFESSIONAL EXPERIENCE
-    =================================================== -->
-
-    <section id="experience" class="experience-section">
-        <div class="container">
-            <div class="row">
-                <div class="section-heading-block">
-                    <span class="section-eyebrow">CAREER JOURNEY</span>
-                    <h1 class="section__title">
-                        Professional <span class="text--purple">Experience</span>
-                    </h1>
-                    <p class="section-intro">
-                        My experience across frontend development and customer-facing roles,
-                        with a focus on building skills, solving problems, and delivering reliable work.
-                    </p>
-                </div>
-
-                <div class="timeline-list">
-                    <article class="timeline-card">
-                        <div class="timeline-mark timeline-mark--skinstric">S</div>
-                        <div class="timeline-content">
-                            <div class="timeline-topline">
-                                <div>
-                                    <h2>Frontend Developer</h2>
-                                    <p class="timeline-company">Skinstric AI</p>
-                                </div>
-                                <span class="timeline-tag">Development</span>
-                            </div>
-                            <p class="timeline-meta">October 2026 · 1 month · Remote</p>
-                            <ul class="timeline-details">
-                                <li>Built and deployed an AI-powered skincare web app using Next.js, React, TypeScript, and Tailwind CSS with a mobile-first UI.</li>
-                                <li>Developed user-facing flows with reusable React components and responsive layouts.</li>
-                            </ul>
-                        </div>
-                    </article>
-
-                    <article class="timeline-card">
-                        <div class="timeline-mark timeline-mark--advance">A</div>
-                        <div class="timeline-content">
-                            <div class="timeline-topline">
-                                <div>
-                                    <h2>Cashier</h2>
-                                    <p class="timeline-company">Advance Auto Parts <span class="timeline-employment">· Part-time</span></p>
-                                </div>
-                                <span class="timeline-tag">Retail</span>
-                            </div>
-                            <p class="timeline-meta">August 2026 – October 2026 · 3 months</p>
-                            <p class="timeline-meta">Raleigh, North Carolina, United States · On-site</p>
-                            <ul class="timeline-details">
-                                <li>Assisted customers with automotive product questions and supported daily store operations in a fast-paced retail environment.</li>
-                            </ul>
-                        </div>
-                    </article>
-
-                    <article class="timeline-card">
-                        <div class="timeline-mark timeline-mark--dollar">D</div>
-                        <div class="timeline-content">
-                            <div class="timeline-topline">
-                                <div>
-                                    <h2>Cashier</h2>
-                                    <p class="timeline-company">Dollar Tree <span class="timeline-employment">· Part-time</span></p>
-                                </div>
-                                <span class="timeline-tag">Retail</span>
-                            </div>
-                            <p class="timeline-meta">December 2025 – August 2026 · 9 months</p>
-                            <p class="timeline-meta">Raleigh, North Carolina, United States · On-site</p>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <!-- ==================================================
-         EDUCATION
-    =================================================== -->
-
-    <section id="education" class="education-section">
-        <div class="container">
-            <div class="row">
-                <div class="section-heading-block">
-                    <span class="section-eyebrow">LEARNING & DEVELOPMENT</span>
-                    <h1 class="section__title">
-                        Education <span class="text--purple">&amp; Training</span>
-                    </h1>
-                    <p class="section-intro">
-                        My academic background and focused software engineering studies.
-                    </p>
-                </div>
-
-                <div class="education-list">
-                    <article class="education-card">
-                        <div class="education-icon education-icon--fes">
-                            <i class="fa-solid fa-code"></i>
-                        </div>
-                        <div class="education-content">
-                            <div class="education-title-row">
-                                <div>
-                                    <h2>Frontend Simplified</h2>
-                                    <p class="education-degree">Certificate of Undergraduate Studies, Computer Software Engineering</p>
-                                </div>
-                                <span class="education-status">Completed</span>
-                            </div>
-                            <p class="timeline-meta">May 2026 – October 2026</p>
-                        </div>
-                    </article>
-
-                    <article class="education-card">
-                        <div class="education-icon education-icon--wake">
-                            <i class="fa-solid fa-graduation-cap"></i>
-                        </div>
-                        <div class="education-content">
-                            <div class="education-title-row">
-                                <div>
-                                    <h2>Wake Technical Community College</h2>
-                                    <p class="education-degree">Associate of Science and Engineering</p>
-                                </div>
-                                <span class="education-status education-status--current">In progress</span>
-                            </div>
-                            <p class="timeline-meta">August 2026 – Present</p>
-                        </div>
-                    </article>
-
-                    <article class="education-card">
-                        <div class="education-icon education-icon--ncca">
-                            <i class="fa-solid fa-school"></i>
-                        </div>
-                        <div class="education-content">
-                            <div class="education-title-row">
-                                <div>
-                                    <h2>NCCA</h2>
-                                    <p class="education-degree">High School Diploma</p>
-                                </div>
-                                <span class="education-status">Completed</span>
-                            </div>
-                            <p class="timeline-meta">August 2022 – May 2026</p>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-<!-- ==================================================
-         TECHNICAL SKILLS
-    =================================================== -->
-
-    <section id="languages">
-
-        <div class="container">
-
-            <div class="row">
-
-
-                <h1 class="section__title">
-
-                    Technical
-                    <span class="text--purple">
-                        Skills
-                    </span>
-
-                </h1>
-
-
-                <div class="language__list">
-
-
-                    <!-- HTML -->
-
-                    <div class="language">
-
-                        <i class="fab fa-html5 fa-4x"></i>
-
-                        <p>
-                            HTML5
-                        </p>
-
-                    </div>
-
-
-                    <!-- JavaScript -->
-
-                    <div class="language">
-
-                        <i class="fab fa-js fa-4x"></i>
-
-                        <p>
-                            JavaScript
-                        </p>
-
-                    </div>
-
-
-                    <!-- Bootstrap -->
-
-                    <div class="language">
-
-                        <i class="fab fa-bootstrap fa-4x"></i>
-
-                        <p>
-                            Bootstrap
-                        </p>
-
-                    </div>
-
-
-                    <!-- Git -->
-
-                    <div class="language">
-
-                        <i class="fab fa-git-alt fa-4x"></i>
-
-                        <p>
-                            Git
-                        </p>
-
-                    </div>
-
-
-                    <!-- GitHub -->
-
-                    <div class="language">
-
-                        <i class="fab fa-github fa-4x"></i>
-
-                        <p>
-                            GitHub
-                        </p>
-
-                    </div>
-
-                    <!-- CSS3 -->
-                    <div class="language">
-                        <i class="fab fa-css3-alt fa-4x"></i>
-                        <p>CSS3</p>
-                    </div>
-
-                    <!-- React -->
-                    <div class="language">
-                        <i class="fab fa-react fa-4x"></i>
-                        <p>React</p>
-                    </div>
-
-                    <!-- Next.js -->
-                    <div class="language">
-                        <i class="fa-solid fa-layer-group fa-4x"></i>
-                        <p>Next.js</p>
-                    </div>
-
-                    <!-- TypeScript -->
-                    <div class="language">
-                        <i class="fa-solid fa-code fa-4x"></i>
-                        <p>TypeScript</p>
-                    </div>
-
-                    <!-- Tailwind CSS -->
-                    <div class="language">
-                        <i class="fa-solid fa-wind fa-4x"></i>
-                        <p>Tailwind CSS</p>
-                    </div>
-
-                    <!-- Python -->
-                    <div class="language">
-                        <i class="fab fa-python fa-4x"></i>
-                        <p>Python</p>
-                    </div>
-
-                    <!-- Java -->
-                    <div class="language">
-                        <i class="fab fa-java fa-4x"></i>
-                        <p>Java</p>
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-
-    <!-- ==================================================
-         FEATURED PROJECTS
-    =================================================== -->
-
-    <section id="projects">
-
-        <div class="container">
-
-            <div class="row">
-
-
-                <h1 class="section__title">
-
-                    Featured
-                    <span class="text--purple">
-                        Projects
-                    </span>
-
-                </h1>
-
-
-                <div class="project__list">
-
-
-                    <!-- ==================================================
-                         PROJECT 1 - FES
-                    =================================================== -->
-
-                    <div class="project">
-
-                        <div class="project__info">
-
-
-                            <span class="project__type">
-
-                                SOFTWARE ENGINEERING
-
-                            </span>
-
-
-                            <h2 class="project__title">
-
-                                FES Institute Virtual
-                                Software Engineering Internship
-
-                            </h2>
-
-
-                            <p class="project__description">
-
-                                Completed a virtual software
-                                engineering internship focused on
-                                frontend development and modern
-                                responsive web applications.
-
-                                The experience included developing
-                                a real-world skincare website and
-                                applying modern frontend development
-                                practices.
-
-                            </p>
-
-
-                            <div class="project__technologies">
-
-                                <span>
-                                    Next.js
-                                </span>
-
-                                <span>
-                                    React
-                                </span>
-
-                                <span>
-                                    JavaScript
-                                </span>
-
-                                <span>
-                                    Tailwind CSS
-                                </span>
-
-                                <span>
-                                    Frontend Development
-                                </span>
-
-                            </div>
-
-
-                            <div class="project__links">
-
-
-                                <a
-                                    href="https://faizan-intership-1.vercel.app/"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    class="project__btn">
-
-                                    Live Demo
-
-                                </a>
-
-
-                                <a
-                                    href="./assets/FES Institute Certificate of Graduation.pdf"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    class="project__btn project__btn--secondary">
-
-                                    Certificate
-
-                                </a>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-
-
-                    <!-- ==================================================
-                         PROJECT 2 - SKINSTRIC
-                    =================================================== -->
-
-                    <div class="project">
-
-                        <div class="project__info">
-
-
-                            <span class="project__type">
-
-                                FRONTEND APPLICATION
-
-                            </span>
-
-
-                            <h2 class="project__title">
-
-                                Skinstric AI
-
-                            </h2>
-
-
-                            <p class="project__description">
-
-                                A modern AI-powered skincare
-                                application focused on a clean,
-                                responsive user interface and
-                                engaging user experience.
-
-                                The project demonstrates modern
-                                frontend architecture and responsive
-                                interface development.
-
-                            </p>
-
-
-                            <div class="project__technologies">
-
-                                <span>
-                                    Next.js
-                                </span>
-
-                                <span>
-                                    React
-                                </span>
-
-                                <span>
-                                    Tailwind CSS
-                                </span>
-
-                                <span>
-                                    JavaScript
-                                </span>
-
-                            </div>
-
-
-                            <div class="project__links">
-
-
-                                <a
-                                    href="https://skinstric-project-ij81761d9-softwere-project.vercel.app/"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    class="project__btn">
-
-                                    Live Demo
-
-                                </a>
-
-
-                                <a
-                                    href="https://github.com/mfaizanamjad21-png/Skincare-Project-"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    class="project__btn project__btn--secondary">
-
-                                    GitHub
-
-                                </a>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-
-
-                    <!-- ==================================================
-                         PROJECT 3 - CARHUB
-                    =================================================== -->
-
-                    <div class="project">
-
-                        <div class="project__info">
-
-
-                            <span class="project__type">
-
-                                WEB APPLICATION
-
-                            </span>
-
-
-                            <h2 class="project__title">
-
-                                CarHub
-
-                            </h2>
-
-
-                            <p class="project__description">
-
-                                A car-focused web application
-                                featuring vehicle exploration,
-                                garage management, comparisons,
-                                reviews, and a fuel calculator.
-
-                                The project demonstrates interactive
-                                frontend functionality and API
-                                integration.
-
-                            </p>
-
-
-                            <div class="project__technologies">
-
-                                <span>
-                                    JavaScript
-                                </span>
-
-                                <span>
-                                    React
-                                </span>
-
-                                <span>
-                                    API Integration
-                                </span>
-
-                                <span>
-                                    CSS
-                                </span>
-
-                                <span>
-                                    GitHub
-                                </span>
-
-                            </div>
-
-
-                            <div class="project__links">
-
-
-                                <a
-                                    href="https://mfaizanamjad21-png.github.io/Car-Project/"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    class="project__btn">
-
-                                    Live Demo
-
-                                </a>
-
-
-                                <a
-                                    href="https://github.com/mfaizanamjad21-png/Car-Project"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    class="project__btn project__btn--secondary">
-
-                                    GitHub
-
-                                </a>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-
-
-                    <!-- ==================================================
-                         PROJECT 4 - NFT
-                    =================================================== -->
-
-                    <div class="project">
-
-                        <div class="project__info">
-
-
-                            <span class="project__type">
-
-                                WEB DEVELOPMENT
-
-                            </span>
-
-
-                            <h2 class="project__title">
-
-                                NFT Marketplace
-
-                            </h2>
-
-
-                            <p class="project__description">
-
-                                A responsive NFT marketplace
-                                interface featuring multiple
-                                pages, navigation, and interactive
-                                frontend components.
-
-                                The project focuses on modern UI
-                                development and responsive design.
-
-                            </p>
-
-
-                            <div class="project__technologies">
-
-                                <span>
-                                    React
-                                </span>
-
-                                <span>
-                                    JavaScript
-                                </span>
-
-                                <span>
-                                    CSS
-                                </span>
-
-                                <span>
-                                    AOS Animations
-                                </span>
-
-                            </div>
-
-
-                            <div class="project__links">
-
-
-                                <a
-                                    href="https://faizan-internship.vercel.app/"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    class="project__btn">
-
-                                    Live Demo
-
-                                </a>
-
-
-                                <a
-                                    href="https://github.com/mfaizanamjad21-png/Faizan-Internship"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    class="project__btn project__btn--secondary">
-
-                                    GitHub
-
-                                </a>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-
-    <!-- ==================================================
-         CERTIFICATIONS
-    =================================================== -->
-
-    <section id="certificates">
-
-        <div class="container">
-
-            <div class="row">
-
-
-                <h1 class="section__title">
-
-                    Professional
-                    <span class="text--purple">
-                        Certifications
-                    </span>
-
-                </h1>
-
-
-                <div class="certificate__list">
-
-
-                    <!-- IBM Data Analyst Professional Certificate -->
-
-                    <div class="certificate certificate--ibm-data-analyst">
-
-                        <h3>
-                            IBM Data Analyst
-                        </h3>
-
-                        <p>
-                            Professional Certificate · Data Analytics<br>
-                            March 2026 – May 2026<br>
-                            94% Grade · 11 Courses Completed
-                        </p>
-
-                        <a
-                            href="https://images.openai.com/static-rsc-4/ild1w5DgSFqG47_W0NmEK5_8YaAgTOJyYfAwIc0O_yyEEFt90y1RFf8n5xoCDpURc3sbI8fLLAAE9Bz9z89dnZK22rbhRZ9ajb0P_XZfYC9mnzZVKvCZ6BFQcKblZ3SrykYa4FXVZzr8sswlq5XkizA2hPwsz6He3eE92mZp55o?purpose=inline"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="certificate__btn">
-
-                            View Credential Badge
-
-                        </a>
-
-                    </div>
-
-
-
-
-                    <!-- FES -->
-
-                    <div class="certificate">
-
-                        <h3>
-
-                            FES Institute Virtual
-                            Software Engineering Internship
-
-                        </h3>
-
-
-                        <p>
-
-                            Certificate of Graduation
-
-                        </p>
-
-
-                        <a
-                            href="./assets/FES Institute Certificate of Graduation.pdf"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="certificate__btn">
-
-                            View Certificate
-
-                        </a>
-
-                    </div>
-
-
-
-                    <!-- Python Project -->
-
-                    <div class="certificate">
-
-                        <h3>
-
-                            Python Project
-                            for Data Science
-
-                        </h3>
-
-
-                        <a
-                            href="./assets/Coursera 04APGLIZ36GL.pdf"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="certificate__btn">
-
-                            View Certificate
-
-                        </a>
-
-                    </div>
-
-
-
-                    <!-- Excel -->
-
-                    <div class="certificate">
-
-                        <h3>
-
-                            Excel Basics
-                            for Data Analysis
-
-                        </h3>
-
-
-                        <a
-                            href="./assets/Coursera 7SZMPJLAG4B4.pdf"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="certificate__btn">
-
-                            View Certificate
-
-                        </a>
-
-                    </div>
-
-
-
-                    <!-- Introduction -->
-
-                    <div class="certificate">
-
-                        <h3>
-
-                            Introduction
-                            to Data Analytics
-
-                        </h3>
-
-
-                        <a
-                            href="./assets/Coursera 7YSPNEHOFDM5.pdf"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="certificate__btn">
-
-                            View Certificate
-
-                        </a>
-
-                    </div>
-
-
-
-                    <!-- Visualization -->
-
-                    <div class="certificate">
-
-                        <h3>
-
-                            Data Visualization
-                            with Python
-
-                        </h3>
-
-
-                        <a
-                            href="./assets/Coursera 8OYN12XLUZIL.pdf"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="certificate__btn">
-
-                            View Certificate
-
-                        </a>
-
-                    </div>
-
-
-
-                    <!-- SQL -->
-
-                    <div class="certificate">
-
-                        <h3>
-
-                            Databases and SQL
-                            for Data Science with Python
-
-                        </h3>
-
-
-                        <a
-                            href="./assets/Coursera 20X80HL8LESU.pdf"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="certificate__btn">
-
-                            View Certificate
-
-                        </a>
-
-                    </div>
-
-
-
-                    <!-- Generative AI -->
-
-                    <div class="certificate">
-
-                        <h3>
-
-                            Generative AI:
-                            Enhance Your Data Analytics Career
-
-                        </h3>
-
-
-                        <a
-                            href="./assets/Coursera 71OQ06CPH53T.pdf"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="certificate__btn">
-
-                            View Certificate
-
-                        </a>
-
-                    </div>
-
-
-
-                    <!-- Capstone -->
-
-                    <div class="certificate">
-
-                        <h3>
-
-                            IBM Data Analyst
-                            Capstone Project
-
-                        </h3>
-
-
-                        <a
-                            href="./assets/Coursera M1VO1HB73UFJ.pdf"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="certificate__btn">
-
-                            View Certificate
-
-                        </a>
-
-                    </div>
-
-
-
-                    <!-- Python -->
-
-                    <div class="certificate">
-
-                        <h3>
-
-                            Python for Data Science,
-                            AI & Development
-
-                        </h3>
-
-
-                        <a
-                            href="./assets/Coursera OVSGVDWE4978.pdf"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="certificate__btn">
-
-                            View Certificate
-
-                        </a>
-
-                    </div>
-
-
-
-                    <!-- Data Analysis -->
-
-                    <div class="certificate">
-
-                        <h3>
-
-                            Data Analysis
-                            with Python
-
-                        </h3>
-
-
-                        <a
-                            href="./assets/Coursera QYK1AI9696FZ.pdf"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="certificate__btn">
-
-                            View Certificate
-
-                        </a>
-
-                    </div>
-
-
-
-                    <!-- Dashboards -->
-
-                    <div class="certificate">
-
-                        <h3>
-
-                            Data Visualization and
-                            Dashboards with Excel and Cognos
-
-                        </h3>
-
-
-                        <a
-                            href="./assets/Coursera U2D18RZZT3ZW.pdf"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="certificate__btn">
-
-                            View Certificate
-
-                        </a>
-
-                    </div>
-
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-
-    <!-- ==================================================
-         CONTACT / HIRE ME
-    =================================================== -->
-
-    <section id="contact">
-
-        <div class="container">
-
-            <div class="row">
-
-
-                <h1 class="section__title">
-
-                    Let's Build
-                    <span class="text--purple">
-                        Something Great
-                    </span>
-
-                </h1>
-
-
-                <p class="frontend__description">
-
-                    I'm interested in software engineering
-                    opportunities, frontend development projects,
-                    and opportunities to continue growing as a
-                    developer.
-
-                    If you have an opportunity or project in mind,
-                    feel free to get in touch.
-
-                </p>
-
-
-                <div class="about-me__links">
-
-
-                    <a
-                        href="mailto:Mfaizanamjad21@gmail.com"
-                        class="project__btn">
-
-                        <i class="fa-solid fa-envelope"></i>
-
-                        Contact Me
-
-                    </a>
-
-
-                    <a
-                        href="./assets/resume.docx.pdf"
-                        download
-                        class="project__btn project__btn--secondary">
-
-                        <i class="fa-solid fa-file-pdf"></i>
-
-                        Resume
-
-                    </a>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-
-    <!-- ==================================================
+    <!-- =========================================
          FOOTER
-    =================================================== -->
+    ========================================== -->
 
     <footer>
 
         <div class="row footer__row">
 
+            <a href="#landing-page" aria-label="Back to top">
 
-            <img
-                src="./assets/logo.jpeg"
-                width="100"
-                alt="Muhammad Faizan Amjad Logo">
+                <img
+                    src="./assets/logo.jpeg"
+                    width="100"
+                    alt="Muhammad Faizan Amjad logo">
+
+            </a>
 
 
             <h2>
-
                 Muhammad Faizan Amjad
-
             </h2>
 
 
             <p>
-
                 Frontend Software Engineer
-
             </p>
 
 
             <div class="footer__social--list">
-
 
                 <a
                     href="https://github.com/mfaizanamjad21-png"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="footer__social--link">
-
                     GitHub
-
                 </a>
 
 
@@ -1648,18 +1558,14 @@
                     target="_blank"
                     rel="noopener noreferrer"
                     class="footer__social--link">
-
                     LinkedIn
-
                 </a>
 
 
                 <a
                     href="mailto:Mfaizanamjad21@gmail.com"
                     class="footer__social--link">
-
                     Email
-
                 </a>
 
 
@@ -1667,19 +1573,15 @@
                     href="./assets/resume.docx.pdf"
                     download
                     class="footer__social--link">
-
                     Resume
-
                 </a>
 
             </div>
 
 
             <p class="footer__copyright">
-
                 © 2026 Muhammad Faizan Amjad.
                 All rights reserved.
-
             </p>
 
         </div>
@@ -1687,114 +1589,92 @@
     </footer>
 
 
-
-    <!-- ==================================================
+    <!-- =========================================
          FLOATING CHAT BUTTON
-    =================================================== -->
+    ========================================== -->
 
-    <div
+    <button
         class="chat-btn"
+        type="button"
         onclick="toggleChat()"
-        role="button"
-        tabindex="0"
-        aria-label="Open contact chat">
+        aria-label="Open contact chat"
+        aria-controls="chatPopup">
 
         <img
             src="./assets/chat-icon.png"
-            alt="Chat">
+            alt="">
 
-    </div>
+    </button>
 
 
-
-    <!-- ==================================================
+    <!-- =========================================
          CHAT MODAL
-    =================================================== -->
+    ========================================== -->
 
     <div
         class="chat-modal"
-        id="chatPopup">
+        id="chatPopup"
+        role="dialog"
+        aria-label="Contact Muhammad Faizan Amjad"
+        aria-modal="false">
 
 
-        <!-- LEFT -->
+        <!-- LEFT SIDE -->
 
         <div class="chat-half chat-about">
 
-
-            <h3>
-
-                About Me
-
-            </h3>
+            <h3>About Me</h3>
 
 
             <div class="chat-profile">
-
 
                 <img
                     src="./assets/f1.jpeg"
                     class="chat-profile-img"
                     alt="Muhammad Faizan Amjad">
 
-
                 <p>
-
-                    <b>
-                        Muhammad Faizan Amjad
-                    </b>
-
+                    <b>Muhammad Faizan Amjad</b>
                     <br>
-
                     Frontend Software Engineer
-
                 </p>
 
             </div>
 
 
             <p class="chat-about-text">
-
                 I build responsive web applications,
                 modern user interfaces, and practical
-                frontend solutions.
-
+                frontend solutions using modern web technologies.
             </p>
 
 
             <h4 class="chat-subtitle">
-
                 Technology
-
             </h4>
 
 
             <div class="chat-icons">
 
-
                 <img
                     src="./assets/javascript-1-225993.webp"
                     alt="JavaScript">
-
 
                 <img
                     src="./assets/react-3-1175109.webp"
                     alt="React">
 
-
                 <img
                     src="./assets/typescript-3521774-2945272.webp"
                     alt="TypeScript">
-
 
                 <img
                     src="./assets/vue-282497.webp"
                     alt="Vue">
 
-
                 <img
                     src="./assets/nuxt-dot-js-3628959-3030184.webp"
                     alt="Nuxt">
-
 
                 <img
                     src="./assets/mobx.png"
@@ -1804,17 +1684,14 @@
 
 
             <h4 class="chat-subtitle">
-
                 Connect
-
             </h4>
 
 
             <div class="chat-icons">
 
-
                 <a
-                    href="https://www.linkedin.com/in/muhammad-faizan-amjad-023a38280"
+                    href="https://www.linkedin.com/in/muhammad-faizan-amjad-023a38280/"
                     target="_blank"
                     rel="noopener noreferrer">
 
@@ -1837,8 +1714,7 @@
                 </a>
 
 
-                <a
-                    href="mailto:Mfaizanamjad21@gmail.com">
+                <a href="mailto:Mfaizanamjad21@gmail.com">
 
                     <img
                         src="./assets/gmail.png"
@@ -1851,25 +1727,21 @@
         </div>
 
 
-
-        <!-- RIGHT -->
+        <!-- RIGHT SIDE -->
 
         <div class="chat-half chat-contact">
 
-
-            <h3>
-
-                Send a Message
-
-            </h3>
+            <h3>Send a Message</h3>
 
 
-            <form
-                id="contactForm"
-                method="POST">
+            <form id="contactForm" method="POST">
 
+                <label for="user_name" class="visually-hidden">
+                    Your Name
+                </label>
 
                 <input
+                    id="user_name"
                     type="text"
                     name="user_name"
                     placeholder="Your Name"
@@ -1877,7 +1749,12 @@
                     required>
 
 
+                <label for="user_email" class="visually-hidden">
+                    Your Email
+                </label>
+
                 <input
+                    id="user_email"
                     type="email"
                     name="user_email"
                     placeholder="Your Email"
@@ -1885,21 +1762,26 @@
                     required>
 
 
+                <label for="user_message" class="visually-hidden">
+                    Your Message
+                </label>
+
                 <textarea
+                    id="user_message"
                     name="message"
                     placeholder="Tell me about your project or opportunity..."
-                    required>
-                </textarea>
+                    rows="5"
+                    required></textarea>
 
 
                 <button
                     type="submit"
                     class="chat-send-btn">
 
+                    <i class="fa-solid fa-paper-plane"></i>
                     Send Message
 
                 </button>
-
 
             </form>
 
@@ -1908,35 +1790,30 @@
     </div>
 
 
-
-    <!-- ==================================================
+    <!-- =========================================
          SUCCESS POPUP
-    =================================================== -->
+    ========================================== -->
 
     <div
         id="submissionPopup"
-        class="popup">
-
+        class="popup"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Message submission confirmation">
 
         <div class="popup-content">
 
-
             <div class="success-check">
-
                 <span class="checkmark"></span>
-
             </div>
 
 
             <p>
-
                 Thank you for reaching out!
 
-                Your message has been submitted
-                successfully.
+                Your message has been submitted successfully.
 
                 I'll get back to you soon.
-
             </p>
 
 
@@ -1954,21 +1831,38 @@
     </div>
 
 
-
-    <!-- ==================================================
+    <!-- =========================================
          CHAT FUNCTION
-    =================================================== -->
+    ========================================== -->
 
     <script>
 
         function toggleChat() {
 
-            const popup =
-                document.getElementById("chatPopup");
+            const popup = document.getElementById("chatPopup");
+
+            if (!popup) return;
 
             popup.classList.toggle("show-chat");
 
         }
+
+
+        // Close chat using Escape key
+
+        document.addEventListener("keydown", function (event) {
+
+            if (event.key === "Escape") {
+
+                const popup = document.getElementById("chatPopup");
+
+                if (popup) {
+                    popup.classList.remove("show-chat");
+                }
+
+            }
+
+        });
 
     </script>
 
@@ -1976,3 +1870,4 @@
 </body>
 
 </html>
+
